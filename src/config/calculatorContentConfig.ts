@@ -533,8 +533,8 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
   mortgage: {
     slug: 'mortgage-calculator',
     canonicalUrl: 'https://paywiseuk.vercel.app/mortgage-calculator',
-    seoTitle: 'Mortgage Calculator UK | Monthly Repayment Estimate',
-    metaDescription: 'Calculate estimated UK mortgage repayments from property price, deposit, interest rate and mortgage term. See monthly repayment estimates.',
+    seoTitle: 'Mortgage Calculator UK | Monthly Payments | PayWise',
+    metaDescription: 'Calculate monthly mortgage payments from loan amount, interest rate and term. Compare repayment and interest-only costs and see total interest paid.',
     h1: 'Mortgage Calculator UK',
     primaryKeyword: 'mortgage calculator UK',
     secondaryKeywords: [
@@ -574,28 +574,36 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
     },
     faqs: [
       {
-        question: 'How is a monthly mortgage repayment calculated?',
-        answer: 'Monthly repayments on a capital repayment mortgage are calculated using the compound loan amortisation formula: M = P[r(1+r)^n] / [(1+r)^n - 1], where P is the loan amount, r is the monthly interest rate (annual rate / 12), and n is the total number of monthly payments (years × 12).',
+        question: 'How much mortgage can I afford?',
+        answer: 'Lenders usually lend around 4 to 4.5 times your annual income, then test whether you could still afford payments if rates rose. On a £50,000 salary that suggests roughly £200,000 to £225,000, before debts and spending are considered. Use an affordability check for a realistic figure.',
       },
       {
-        question: 'What is Loan-to-Value (LTV) and why does it matter?',
-        answer: 'Loan-to-Value (LTV) is the percentage ratio of your mortgage loan relative to the property\'s purchase price. For example, borrowing £240,000 on a £300,000 home is an 80% LTV. Lower LTV tiers (such as 60% or 75%) represent less risk to lenders and generally offer the lowest fixed interest rates.',
+        question: 'How to calculate monthly mortgage payments?',
+        answer: 'Monthly repayment depends on the loan amount, interest rate and term. The standard formula spreads capital and interest evenly over the term: payment = loan × monthly rate ÷ (1 − (1 + monthly rate)^−number of payments). The calculator above does this automatically for any figures.',
+      },
+      {
+        question: 'How much is the monthly payment on a £200,000 mortgage?',
+        answer: 'At 4.5% interest over a 25-year repayment term, a £200,000 mortgage costs about £1,111.66 a month. Interest-only payments would be £750 a month, but the £200,000 loan itself would still be owed in full at the end of the term.',
+      },
+      {
+        question: 'How much is the monthly payment on a £250,000 mortgage?',
+        answer: 'At 4.5% interest over a 25-year repayment term, a £250,000 mortgage costs about £1,389.58 a month. If the rate were 5% instead, payments would rise to about £1,461.48 a month, showing how strongly the interest rate affects the monthly cost.',
+      },
+      {
+        question: 'How much is the monthly payment on a £300,000 mortgage?',
+        answer: 'At 4.5% interest over a 25-year repayment term, a £300,000 mortgage costs about £1,667.50 a month, with about £200,249.23 of interest paid over the full term. A larger deposit, lower rate or longer term would each reduce the monthly payment.',
       },
       {
         question: 'What is the difference between repayment and interest-only mortgages?',
-        answer: 'On a repayment mortgage, each monthly payment pays off all interest plus part of the capital loan, leaving a £0 balance at the end of the term. On an interest-only mortgage, payments cover only the monthly interest; the initial loan amount is not reduced and must be paid in full at the end of the term.',
+        answer: 'With a repayment mortgage, each monthly payment covers interest plus some capital, so the loan is cleared by the end of the term. With interest-only, payments cover interest alone and the full loan must be repaid another way at the end, so monthly payments are lower.',
       },
       {
-        question: 'Can I overpay my mortgage in the UK?',
-        answer: 'Most UK fixed-rate mortgages permit overpayments of up to 10% of the outstanding mortgage balance each year without incurring Early Repayment Charges (ERCs). Overpaying reduces the principal balance, saving substantial interest over the term.',
+        question: 'How does deposit size affect mortgage payments?',
+        answer: 'A bigger deposit means a smaller loan and usually a lower interest rate, so payments fall twice over. On a £300,000 home at 4.5% over 25 years, borrowing £270,000 costs about £1,500.75 a month, while borrowing £240,000 costs about £1,334.00 a month.',
       },
       {
-        question: 'How do interest rates affect my monthly mortgage payment?',
-        answer: 'Because mortgage loans are large and span decades, even small changes in interest rates have a significant impact. On a £250,000 25-year mortgage, a 1% rate increase (e.g. from 4% to 5%) increases monthly payments by roughly £140 per month (£1,680 per year).',
-      },
-      {
-        question: 'What other costs should I budget for when buying a home in the UK?',
-        answer: 'In addition to your monthly repayment, budget for Stamp Duty Land Tax (SDLT in England/NI, LBTT in Scotland, LTT in Wales), mortgage broker and arrangement fees, valuation and structural survey fees, legal conveyancing costs, building insurance, and moving expenses.',
+        question: 'What is loan-to-value (LTV) and why does it matter?',
+        answer: 'Loan-to-value is your mortgage as a percentage of the property price. Borrowing £240,000 on a £300,000 home is 80% LTV. Lower LTV bands, such as 75% or 60%, usually unlock lower interest rates, because the lender is taking less risk on the loan.',
       },
     ],
     relatedCalculators: [
@@ -893,8 +901,8 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
   capital_gains: {
     slug: 'capital-gains-tax-calculator',
     canonicalUrl: 'https://paywiseuk.vercel.app/capital-gains-tax-calculator',
-    seoTitle: 'Capital Gains Tax Calculator UK | Estimate CGT',
-    metaDescription: 'Estimate UK Capital Gains Tax using sale proceeds, purchase cost, allowable costs and other taxable income. For general guidance only.',
+    seoTitle: 'Capital Gains Tax Calculator UK 2026/27 | PayWise',
+    metaDescription: 'Estimate Capital Gains Tax for 2026/27 using the £3,000 annual exempt amount and 18% and 24% rates for property, shares and other assets.',
     h1: 'Capital Gains Tax Calculator UK',
     primaryKeyword: 'Capital Gains Tax calculator UK',
     secondaryKeywords: [
@@ -939,40 +947,20 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
     },
     faqs: [
       {
-        question: 'What are the UK Capital Gains Tax rates for 2026/27?',
-        answer: 'Following the Autumn Budget, Capital Gains Tax rates are 18% for Basic Rate taxpayers and 24% for Higher and Additional Rate taxpayers across both standard assets (shares, funds, crypto) and residential property.',
+        question: 'How to calculate capital gains tax?',
+        answer: 'Take the sale price, subtract what you paid and allowable costs such as legal or broker fees, then deduct the £3,000 annual exempt amount. For example, a £14,500 gain leaves £11,500 taxable; at 18% that is £2,070 of Capital Gains Tax.',
       },
       {
-        question: 'What is the UK Capital Gains Tax Annual Exempt Amount?',
-        answer: 'The individual Annual Exempt Amount is £3,000 per tax year. Gains up to £3,000 are completely free of Capital Gains Tax. For trusts, the allowance is £1,500.',
+        question: 'What is the capital gains tax annual exempt amount?',
+        answer: 'The annual exempt amount is £3,000 for individuals in 2026/27, meaning the first £3,000 of net gains each tax year is tax-free. It cannot be carried forward if unused, and most trusts get a smaller £1,500 exempt amount instead each year.',
       },
       {
-        question: 'Do I pay Capital Gains Tax when selling my main home?',
-        answer: 'If the property has been your only or main home for the entire period of ownership, you typically qualify for 100% Private Residence Relief (PRR) and pay £0 Capital Gains Tax on the sale.',
+        question: 'What are the current capital gains tax rates?',
+        answer: 'Capital Gains Tax is 18% on gains within your unused basic-rate Income Tax band and 24% on gains above it, for both residential property and other assets such as shares. Your taxable gain is added on top of your income to decide the rate.',
       },
       {
-        question: 'Can I deduct capital losses against capital gains?',
-        answer: 'Yes, you can deduct allowable capital losses incurred in the same tax year from your total capital gains. Unused losses from previous tax years can also be carried forward and offset against future taxable gains.',
-      },
-      {
-        question: 'How long do I have to pay Capital Gains Tax on UK property?',
-        answer: 'For UK residential property disposals where CGT is due, you must report the gain and pay the tax to HMRC within 60 days of the completion date using the online UK Property Account.',
-      },
-      {
-        question: 'How does my salary affect the Capital Gains Tax rate I pay?',
-        answer: 'Your taxable capital gain is added on top of your taxable employment income to determine which rate applies. Any gain fitting within your unused basic rate tax band (up to £50,270) is taxed at 18%, and the portion exceeding £50,270 is taxed at 24%.',
-      },
-      {
-        question: 'What allowable costs can I deduct when calculating a capital gain?',
-        answer: 'You can deduct purchase costs (e.g. stamp duty, conveyancing fees), disposal costs (e.g. estate agent and advertising fees), and capital improvement costs (e.g. building an extension), but not routine maintenance or repair costs.',
-      },
-      {
-        question: 'Do I pay Capital Gains Tax on assets transferred to a spouse?',
-        answer: 'Transfers of assets between legally married spouses or registered civil partners who live together are treated on a \'no gain, no loss\' basis and do not trigger an immediate Capital Gains Tax charge.',
-      },
-      {
-        question: 'How do I calculate capital gains tax on shares in the UK?',
-        answer: 'Take the sale proceeds, subtract the purchase cost and allowable costs (such as broker fees) to get the gain, then subtract the £3,000 Annual Exempt Amount. The remaining taxable gain is taxed at 18% if it falls within your unused basic-rate band (up to £50,270 of total taxable income) and 24% above it. For example, a basic-rate taxpayer selling shares with a £14,500 gain after £500 of fees pays tax on £11,500, which is £2,070 at 18%. Shares held inside an ISA are exempt. Use the calculator above with your proceeds, costs and other income for an exact figure.',
+        question: 'When do I have to report and pay capital gains tax?',
+        answer: 'For UK residential property where tax is due, you must report the gain and pay within 60 days of completion using HMRC\'s Capital Gains Tax on UK property service. Other gains go on your Self Assessment return, with tax due by 31 January after the tax year.',
       },
     ],
     relatedCalculators: [
@@ -998,8 +986,8 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
   stamp_duty: {
     slug: 'stamp-duty-calculator',
     canonicalUrl: 'https://paywiseuk.vercel.app/stamp-duty-calculator',
-    seoTitle: 'Stamp Duty Calculator UK 2026/27 | Free SDLT Stamp Calculator',
-    metaDescription: 'Free UK Stamp Duty Calculator (SDLT) for 2026/2027. Calculate Stamp Duty Land Tax for first-time buyers, home movers, and second homes (5% surcharge).',
+    seoTitle: 'Stamp Duty Calculator UK 2026/27 | SDLT | PayWise',
+    metaDescription: 'Calculate Stamp Duty Land Tax in England and Northern Ireland for 2026/27, including first-time buyer relief and the 5% additional property surcharge.',
     h1: 'Stamp Duty Calculator UK (SDLT 2026/2027)',
     primaryKeyword: 'stamp duty calculator',
     secondaryKeywords: [
@@ -1073,56 +1061,36 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
     },
     faqs: [
       {
-        question: 'How much stamp duty will I pay on a £300,000 house in the UK?',
-        answer: 'For a home mover replacing their main residence, stamp duty on a £300,000 house is £5,000 (0% on the first £125,000, 2% on the next £125,000 = £2,500, and 5% on the remaining £50,000 = £2,500). For a first-time buyer, stamp duty is £0 because first-time buyers pay 0% up to £300,000. For an additional property or buy-to-let, stamp duty is £20,000 (£5,000 standard tax + £15,000 surcharge at 5% of £300,000).',
+        question: 'How is stamp duty calculated in England?',
+        answer: 'Stamp Duty Land Tax is charged in slices of the price, like Income Tax. In England and Northern Ireland you pay 0% up to £125,000, 2% to £250,000, 5% to £925,000, 10% to £1.5 million and 12% above. Each rate applies only to that slice.',
       },
       {
-        question: 'How much stamp duty will I pay on a £400,000 or £500,000 house?',
-        answer: 'For a home mover: a £400,000 house incurs £10,000 in SDLT; a £500,000 house incurs £15,000. For a first-time buyer: a £400,000 house incurs £5,000 SDLT (5% on £100,000 above £300,000); a £500,000 house incurs £10,000 (5% on £200,000 above £300,000). For second homes/buy-to-let: a £400,000 house incurs £30,000 and a £500,000 house incurs £40,000 (standard tax + 5% of the full price).',
+        question: 'What are the current stamp duty rates and thresholds?',
+        answer: 'For a main home in England or Northern Ireland, the rates are 0% to £125,000, 2% from £125,001 to £250,000, 5% to £925,000, 10% to £1.5 million and 12% above that. Scotland and Wales use different property taxes, LBTT and LTT.',
       },
       {
-        question: 'What is Stamp Duty Land Tax (SDLT)?',
-        answer: 'Stamp Duty Land Tax (SDLT) is a statutory tax payable to HMRC when you purchase property or land over a certain price threshold in England and Northern Ireland.',
+        question: 'How much stamp duty will I pay on a £300,000 house?',
+        answer: 'A home mover pays £5,000 on a £300,000 house: 0% on the first £125,000, 2% (£2,500) on the next £125,000 and 5% (£2,500) on the last £50,000. A first-time buyer pays £0, and an additional property buyer pays £20,000 including the surcharge.',
       },
       {
-        question: 'How does First-Time Buyer Stamp Duty relief work?',
-        answer: 'First-time buyers pay 0% Stamp Duty on properties up to £300,000, and 5% on the portion between £300,001 and £500,000. If the purchase price exceeds £500,000, no first-time buyer relief is available and standard rates apply.',
+        question: 'How much stamp duty will I pay on a £500,000 house?',
+        answer: 'A home mover pays £15,000 on a £500,000 house: 0% to £125,000, 2% (£2,500) to £250,000 and 5% (£12,500) on the remaining £250,000. A first-time buyer pays £10,000, while an additional property buyer pays £40,000 in total, including the extra 5% surcharge.',
       },
       {
-        question: 'What is the Stamp Duty surcharge on second homes and buy-to-let properties?',
-        answer: 'Following the Autumn Budget, buyers of second homes, holiday lets, or buy-to-let properties pay an additional 5% surcharge across all SDLT rate bands on top of standard residential rates.',
+        question: 'How does first-time buyer stamp duty relief work?',
+        answer: 'First-time buyers pay no stamp duty on homes up to £300,000, then 5% on the part between £300,001 and £500,000. Above £500,000 there is no relief at all and standard rates apply to the whole price. Nobody buying with you can have owned a home before.',
       },
       {
-        question: 'When do I have to pay Stamp Duty to HMRC?',
-        answer: 'You have 14 days from the date of completion to submit a Stamp Duty Land Tax return to HMRC and pay any tax due. Usually, your conveyancing solicitor handles this as part of the legal completion process.',
+        question: 'What is the additional property stamp duty surcharge?',
+        answer: 'Buyers of second homes and buy-to-let properties pay 5 percentage points on top of every stamp duty band, on purchases of £40,000 or more. On a £300,000 additional property that adds £15,000, taking the total bill from £5,000 to £20,000.',
       },
       {
-        question: 'How much stamp duty will I pay on a second home?',
-        answer: 'A second home or buy-to-let pays standard SDLT plus a 5% surcharge on the full price. For example, on a £400,000 second home the standard tax is £10,000 and the surcharge is £20,000, for a total of £30,000. On a £500,000 second home the total is £40,000 (£15,000 standard tax + £25,000 surcharge).',
+        question: 'Who pays stamp duty, and when?',
+        answer: 'The buyer pays stamp duty, not the seller. You must file the Stamp Duty Land Tax return and pay HMRC within 14 days of completion, although your solicitor or conveyancer usually does this for you as part of the purchase. Late payment can mean penalties and interest.',
       },
       {
-        question: 'How much stamp duty do I pay on a £450,000 house?',
-        answer: 'For a home mover, stamp duty on a £450,000 house is £12,500 (0% on the first £125,000, 2% on the next £125,000 = £2,500, and 5% on the remaining £200,000 = £10,000). For a first-time buyer it is £7,500 (5% on £150,000 above £300,000). For a second home it is £35,000 (£12,500 standard tax + £22,500 surcharge).',
-      },
-      {
-        question: 'What is the stamp duty on a house calculator for England and Northern Ireland?',
-        answer: 'Use the calculator above: enter the property price and buyer type (home mover, first-time buyer, or second home / buy-to-let) and it applies the current SDLT bands — 0% to £125,000, 2% to £250,000, 5% to £925,000, 10% to £1,500,000, 12% above — plus first-time buyer relief to £500,000 and the 5% second-home surcharge where it applies. Scotland (LBTT) and Wales (LTT) use different taxes.',
-      },
-      {
-        question: 'Does this stamp calculator apply to properties in Scotland or Wales?',
-        answer: 'No. Stamp Duty (SDLT) applies to England and Northern Ireland only. Property purchases in Scotland are subject to Land and Buildings Transaction Tax (LBTT), while Wales operates Land Transaction Tax (LTT).',
-      },
-      {
-        question: 'Can I add Stamp Duty to my mortgage loan?',
-        answer: 'Some mortgage lenders permit you to borrow extra funds to cover Stamp Duty if your loan-to-value (LTV) ratio and affordability allow it. However, this increases your monthly repayment and total interest paid.',
-      },
-      {
-        question: 'How do I calculate stamp duty, and how is stamp duty land tax worked out?',
-        answer: 'First choose your buyer type, then split the price across the bands: 0% on the first £125,000, 2% on £125,001–£250,000, 5% on £250,001–£925,000, 10% to £1,500,000 and 12% above. First-time buyers pay 0% to £300,000 and 5% to £500,000, with no relief above £500,000. Second homes and buy-to-let add a 5% surcharge on the full price. For example, a home mover buying at £350,000 pays £7,500 (0% + £2,500 + £5,000). Enter your price and buyer type above for an exact figure. This calculator covers England and Northern Ireland only; Scotland and Wales use LBTT and LTT.',
-      },
-      {
-        question: 'How much stamp duty will I pay on a £250,000, £350,000 or £600,000 house?',
-        answer: 'On a £250,000 house: home mover £2,500, first-time buyer £0, second home £15,000. On a £350,000 house: home mover £7,500, first-time buyer £2,500, second home £25,000. On a £600,000 house: home mover £20,000, first-time buyer £20,000 (no relief above £500,000, so standard rates apply), second home £50,000. For any other price, enter it in the calculator above — it applies the same bands, relief and surcharge.',
+        question: 'Does stamp duty apply in Scotland and Wales?',
+        answer: 'No. Stamp Duty Land Tax applies only in England and Northern Ireland. Scotland charges Land and Buildings Transaction Tax (LBTT) and Wales charges Land Transaction Tax (LTT), each with its own rates and thresholds, so this calculator should not be used for Scottish or Welsh purchases.',
       },
     ],
     relatedCalculators: [
@@ -1886,8 +1854,8 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
   credit_card_repayment: {
     slug: 'credit-card-repayment-calculator',
     canonicalUrl: 'https://paywiseuk.vercel.app/credit-card-repayment-calculator',
-    seoTitle: 'Credit Card Repayment & Minimum Payment Calculator UK (2026/2027)',
-    metaDescription: 'Calculate how much the minimum payment is on your UK credit card, what your monthly repayment will be, payoff timeline, and how much interest you will save.',
+    seoTitle: 'Credit Card Minimum Payment Calculator UK | PayWise',
+    metaDescription: 'Work out your credit card minimum payment, monthly interest and payoff time. See how long minimum payments take and how much interest you will pay.',
     h1: 'Credit Card Repayment & Minimum Payment Calculator UK',
     primaryKeyword: 'how much is the minimum payment on a credit card',
     secondaryKeywords: [
@@ -1969,68 +1937,36 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
     },
     faqs: [
       {
-        question: 'How much is the minimum payment on a credit card in the UK?',
-        answer: 'This calculator assumes interest = balance x APR / 12 and the minimum payment is the greatest of £5, 2.5% of the balance, or 1% of the balance plus monthly interest. Your card issuer statement may differ slightly. For example, on a £2,000 balance at 24.9% APR, month 1 interest is £41.50, so the candidates are £5, £50.00 (2.5%) and £61.50 (1% + interest) — the initial minimum payment is exactly £61.50.',
+        question: 'How to calculate minimum payment on a credit card?',
+        answer: 'Work out three figures and pay the largest: £5, 2.5% of your balance, or 1% of your balance plus that month\'s interest. Monthly interest is balance × APR ÷ 12. On £3,000 at 22% APR, interest is £55, so the minimum payment is £85.',
       },
       {
-        question: 'What is the minimum repayment on a credit card if I have a £1,000, £3,000, or £5,000 balance?',
-        answer: 'On a standard 24.9% APR UK credit card, using this calculator rule: for a £1,000 balance, the initial minimum payment is £30.75/month; for a £3,000 balance, it is £92.25/month; and for a £5,000 balance, it is £153.75/month. As you pay down the balance, the required minimum drops each month, which slows down your debt reduction.',
+        question: 'What is the minimum payment on a credit card, and what percentage is it?',
+        answer: 'There is no single UK percentage, because each lender sets its own formula. A typical minimum payment is the greatest of £5, 2.5% of the balance, or 1% of the balance plus monthly interest. Always check your statement, as your card\'s exact percentage may differ.',
       },
       {
-        question: 'What will my minimum credit card payment be if I only pay the minimum each month?',
-        answer: 'If you only pay the minimum, your payment will decrease every month as your principal balance falls. However, because smaller payments cover less and less principal, clearing a £2,500 balance at 24.9% APR takes 327 months (27 years 3 months) and £4,960.98 in interest on this calculator rule — almost twice the original balance in interest alone.',
+        question: 'How much interest will I pay on my credit card?',
+        answer: 'It depends on your balance, APR and monthly payment. Paying only the minimum on £3,000 at 22% APR costs about £5,286.63 in interest over 340 months. Paying a fixed £100 a month clears it in 44 months and costs about £1,395.34 in interest instead.',
       },
       {
-        question: 'How much will my minimum credit card payment be on a 0% interest balance transfer card?',
-        answer: 'On a 0% interest promotional card, there is no monthly interest added, so under this calculator rule the candidates are £5, £75.00 (2.5%) and £30.00 (1%) — the minimum payment is £75.00 per month on a £3,000 balance. To clear the balance before the 0% deal expires (e.g. 24 months), you should divide £3,000 by 24 = £125 fixed per month.',
+        question: 'How are credit card repayments calculated?',
+        answer: 'Each month, interest is added to your balance first, then your payment is taken off. Monthly interest is roughly balance × APR ÷ 12, so a £3,000 balance at 22% APR adds £55 interest in month one. Paying more than the interest reduces the balance.',
       },
       {
-        question: 'Why do minimum credit card payments take so long to clear debt?',
-        answer: 'As your balance decreases, the required minimum payment decreases alongside it. This means you repay progressively less principal each month, dragging out the repayment term across decades and racking up substantial interest charges.',
+        question: 'How long to pay off a credit card?',
+        answer: 'Paying only the minimum takes decades, because the payment shrinks as the balance falls. A £3,000 balance at 22% APR takes 340 months (28 years 4 months) on minimum payments. A fixed £100 a month clears the same balance in 44 months.',
       },
       {
-        question: 'What is a typical credit card APR in the UK?',
-        answer: 'Typical representative credit card APRs in the UK often range from around 21.9% to 29.9%, and 24.9% is a common representative APR for standard credit cards — check your own card agreement for your exact rate. Specialist credit builder cards can exceed 34.9%.',
+        question: 'How much will my credit card payment be?',
+        answer: 'Your minimum payment depends on your balance and APR. Using the typical formula, £3,000 at 22% APR means a first minimum payment of £85, which then falls each month. Enter your own balance and APR in the calculator above for your exact payment.',
       },
       {
-        question: 'How is daily interest calculated on a UK credit card?',
-        answer: 'Daily interest is calculated by dividing your annual interest rate by 365 and multiplying by your daily balance. At 24.9% APR, a £3,000 balance accumulates roughly £2.05 of interest every single day.',
+        question: 'How to calculate monthly credit card interest?',
+        answer: 'Multiply your balance by your APR, then divide by 12. For example, £3,000 × 22% ÷ 12 = £55 of interest in a month, roughly £1.81 a day. Interest is usually worked out daily on the balance you owe, then added monthly.',
       },
       {
-        question: 'What is a 0% balance transfer credit card?',
-        answer: 'A 0% balance transfer card allows you to move existing high-interest credit card debt to a new provider with 0% interest for a promotional period (typically 12 to 30 months), usually in exchange for a one-off transfer fee of 1.5% to 3.5%.',
-      },
-      {
-        question: 'How do I calculate the minimum payment on a credit card?',
-        answer: 'This calculator assumes interest = balance x APR / 12 and the minimum payment is the greatest of £5, 2.5% of the balance, or 1% of the balance plus monthly interest. For example, on a £3,000 balance at 24.9% APR, month 1 interest is £62.25, so the candidates are £5, £75.00 (2.5%) and £92.25 (1% + interest) — the initial minimum payment is £92.25.',
-      },
-      {
-        question: 'How long will it take to pay off my credit card if I only pay the minimum?',
-        answer: 'On this calculator at 24.9% APR, a £1,000 balance takes 236 months (19 years 8 months) and £1,848.48 in interest; a £2,500 balance takes 327 months (27 years 3 months) and £4,960.98 in interest; a £5,000 balance takes 396 months (33 years 0 months) and £10,148.48 in interest. Paying a fixed amount instead cuts years off that timeline.',
-      },
-      {
-        question: 'How much interest will I pay on a credit card?',
-        answer: 'It depends on the balance, APR and payment. On this calculator at 24.9% APR, a £3,000 balance paid at the minimum only costs £5,998.48 in interest over 345 months, while a fixed £150/month payment costs £915.95 in interest over 27 months — a saving of £5,082.53. Use the calculator above with your own balance and APR for an exact figure.',
-      },
-      {
-        question: 'What are persistent debt rules in the UK?',
-        answer: 'Under Financial Conduct Authority (FCA) rules, if you have paid more in interest and charges than principal over an 18 to 36 month period, your lender must contact you and encourage you to increase your payments to clear the balance within 3 to 4 years.',
-      },
-      {
-        question: 'Will paying off my credit card early hurt my credit score?',
-        answer: 'No. Clearing your balance reduces your credit utilisation ratio (the percentage of available credit you are using), which is one of the most positive factors for boosting your UK credit score.',
-      },
-      {
-        question: 'How do credit card repayments work, and how are credit card repayments calculated?',
-        answer: 'Each month your payment first covers interest and charges, then reduces the balance. On this calculator, monthly interest is balance x APR / 12, and the minimum payment is the greatest of £5, 2.5% of the balance, or 1% of the balance plus monthly interest. Because a minimum payment falls as the balance falls, it clears debt slowly: at 24.9% APR a £2,500 balance takes 327 months and £4,960.98 in interest on minimum payments alone. A fixed monthly payment clears the same balance far faster — use the fixed-payment option above to compare.',
-      },
-      {
-        question: 'Which credit card should I pay off first?',
-        answer: 'If you have more than one card, the method that saves the most interest is to pay the minimum on every card, then put any extra money towards the card with the highest APR first, then move to the next highest once it is cleared. The alternative, paying the smallest balance first, can help motivation but usually costs more interest. This calculator works one card at a time: enter each card\'s balance and APR separately to compare total interest and payoff time, then apply the extra payment to the highest-APR card.',
-      },
-      {
-        question: 'How do I calculate credit card interest, charges and APR?',
-        answer: 'Monthly interest is balance x APR / 12. For example, a £3,000 balance at 24.9% APR accrues £62.25 of interest in a month, or about £2.05 per day (APR / 365 x balance). APR is the annual rate including most mandatory charges, so it is the right rate to compare cards, but it does not include late-payment or cash-advance fees, which are charged separately. Enter your balance and APR above for an exact payoff timeline and total interest figure.',
+        question: 'How do credit card repayments work?',
+        answer: 'You borrow up to your credit limit, then repay at least the minimum payment each month by the due date. Payments cover interest and charges first, then reduce the balance. Paying in full each month usually avoids interest; paying only the minimum is the slowest, costliest option.',
       },
     ],
     relatedCalculators: [

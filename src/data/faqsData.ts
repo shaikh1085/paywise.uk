@@ -235,28 +235,20 @@ export const DAY_RATE_FAQS: FaqItem[] = [
 
 export const HOURLY_FAQS: FaqItem[] = [
   {
-    question: 'How do I calculate annual salary from an hourly wage in the UK?',
-    answer: 'Multiply your hourly rate by the number of contracted hours per week, then multiply by 52 (the number of weeks in a year). For example, £18/hour x 37.5 hours/week x 52 weeks = £35,100 gross annual salary.',
+    question: 'How to convert yearly salary to hourly pay?',
+    answer: 'Divide your yearly salary by the hours you work in a year. At 37.5 hours a week you work 1,950 hours a year, so a £35,100 salary equals £18.00 an hour. At 40 hours a week, divide by 2,080 hours instead.',
   },
   {
-    question: 'What is the UK National Minimum Wage and National Living Wage?',
-    answer: 'The National Living Wage applies to workers aged 21 and over (currently £11.44 per hour). Separate lower statutory rates apply to 18–20 year olds, under 18s, and apprentices.',
+    question: 'How much an hour is £30,000 a year?',
+    answer: 'A £30,000 salary is about £15.38 an hour if you work 37.5 hours a week (1,950 hours a year), or about £14.42 an hour at 40 hours a week. These are gross figures, before Income Tax and National Insurance are deducted.',
   },
   {
-    question: 'How does working overtime affect hourly net pay?',
-    answer: 'Overtime hours paid at enhanced multipliers (e.g. 1.5x time-and-a-half or 2.0x double time) increase your gross earnings. However, extra income is taxed at your current marginal rate (20% or 40% income tax plus 8% or 2% NI).',
+    question: 'How many working hours are there in a year?',
+    answer: 'A full-time worker on 37.5 hours a week works 1,950 hours a year (37.5 × 52 weeks), and 40 hours a week equals 2,080 hours. Paid holiday is included in these figures, because salaried staff are paid for their leave.',
   },
   {
-    question: 'Are hourly employees entitled to paid holiday in the UK?',
-    answer: 'Yes. Almost all UK workers are legally entitled to 5.6 weeks of paid annual leave per year (28 days for someone working 5 days a week, pro-rata for part-time workers).',
-  },
-  {
-    question: 'Do hourly paid workers pay National Insurance weekly or monthly?',
-    answer: 'National Insurance is calculated based on your specific earnings period (each week if paid weekly, or each calendar month if paid monthly). Unlike Income Tax, Class 1 NI is non-cumulative.',
-  },
-  {
-    question: 'How do zero-hours contracts calculate holiday pay?',
-    answer: 'Under UK holiday pay guidance, irregular-hours and zero-hours workers accrue statutory holiday entitlement at the rate of 12.07% of the actual hours worked in each pay period.',
+    question: 'How much is £15 an hour as a yearly salary?',
+    answer: '£15 an hour equals £29,250 a year at 37.5 hours a week, or £31,200 a year at 40 hours a week, before tax. Part-time hours reduce this in proportion: 20 hours a week at £15 an hour equals £15,600 a year.',
   },
 ];
 
