@@ -329,7 +329,7 @@ export const SALARY_SACRIFICE_FAQS: FaqItem[] = [
   },
   {
     question: 'How does electric vehicle (EV) salary sacrifice work?',
-    answer: 'You sacrifice a portion of your monthly pre-tax salary to lease a brand new electric car. While you pay Benefit in Kind (BiK) company car tax on just 4% of the car's list price in 2026/27, you save up to 40%–45% Income Tax and National Insurance on the lease, insurance, and maintenance costs.',
+    answer: 'You sacrifice a portion of your monthly pre-tax salary to lease a brand new electric car. While you pay Benefit in Kind (BiK) company car tax on just 4% of the car\'s list price in 2026/27, you save up to 40%–45% Income Tax and National Insurance on the lease, insurance, and maintenance costs.',
   },
   {
     question: 'Can salary sacrifice help avoid the £100k tax trap or Child Benefit charge?',

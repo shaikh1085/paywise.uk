@@ -533,7 +533,7 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
   mortgage: {
     slug: 'mortgage-calculator',
     canonicalUrl: 'https://paywiseuk.vercel.app/mortgage-calculator',
-    seoTitle: 'Mortgage Calculator UK | Monthly Payments | PayWise',
+    seoTitle: 'Mortgage Calculator UK | Monthly Payments | PayWise UK',
     metaDescription: 'Calculate monthly mortgage payments from loan amount, interest rate and term. Compare repayment and interest-only costs and see total interest paid.',
     h1: 'Mortgage Calculator UK',
     primaryKeyword: 'mortgage calculator UK',
@@ -901,7 +901,7 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
   capital_gains: {
     slug: 'capital-gains-tax-calculator',
     canonicalUrl: 'https://paywiseuk.vercel.app/capital-gains-tax-calculator',
-    seoTitle: 'Capital Gains Tax Calculator UK 2026/27 | PayWise',
+    seoTitle: 'Capital Gains Tax Calculator UK 2026/27 | PayWise UK',
     metaDescription: 'Estimate Capital Gains Tax for 2026/27 using the £3,000 annual exempt amount and 18% and 24% rates for property, shares and other assets.',
     h1: 'Capital Gains Tax Calculator UK',
     primaryKeyword: 'Capital Gains Tax calculator UK',
@@ -986,7 +986,7 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
   stamp_duty: {
     slug: 'stamp-duty-calculator',
     canonicalUrl: 'https://paywiseuk.vercel.app/stamp-duty-calculator',
-    seoTitle: 'Stamp Duty Calculator UK 2026/27 | SDLT | PayWise',
+    seoTitle: 'Stamp Duty Calculator UK 2026/27 | SDLT | PayWise UK',
     metaDescription: 'Calculate Stamp Duty Land Tax in England and Northern Ireland for 2026/27, including first-time buyer relief and the 5% additional property surcharge.',
     h1: 'Stamp Duty Calculator UK (SDLT 2026/2027)',
     primaryKeyword: 'stamp duty calculator',
@@ -1854,7 +1854,7 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
   credit_card_repayment: {
     slug: 'credit-card-repayment-calculator',
     canonicalUrl: 'https://paywiseuk.vercel.app/credit-card-repayment-calculator',
-    seoTitle: 'Credit Card Minimum Payment Calculator UK | PayWise',
+    seoTitle: 'Credit Card Minimum Payment Calculator UK | PayWise UK',
     metaDescription: 'Work out your credit card minimum payment, monthly interest and payoff time. See how long minimum payments take and how much interest you will pay.',
     h1: 'Credit Card Repayment & Minimum Payment Calculator UK',
     primaryKeyword: 'how much is the minimum payment on a credit card',
