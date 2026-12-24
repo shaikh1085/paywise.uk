@@ -206,18 +206,18 @@ export const COUNCIL_TAX_BANDS: CouncilTaxBandInfo[] = [
 export const COUNCIL_TAX_BAND_D_AVERAGES: Record<CouncilTaxCountry, { label: string; averageBandD: number; notes: string }> = {
   england: {
     label: 'England Average',
-    averageBandD: 2171,
-    notes: 'Average Band D council tax across all English billing authorities (including adult social care precept and parish precepts).',
+    averageBandD: 2392,
+    notes: 'Average Band D council tax in England for 2026/27 (£2,391.52, including adult social care precept and parish precepts).',
   },
   scotland: {
     label: 'Scotland Average',
-    averageBandD: 1494,
-    notes: 'Average Scottish local authority Band D council tax (excluding statutory Scottish Water & Waste charges).',
+    averageBandD: 1653,
+    notes: 'Average Scottish local authority Band D council tax for 2026/27 (£1,653.44, excluding Scottish Water & Waste charges).',
   },
   wales: {
     label: 'Wales Average',
-    averageBandD: 2024,
-    notes: 'Average Band D council tax in Wales (based on 2003 property valuation list).',
+    averageBandD: 2283,
+    notes: 'Average Band D council tax in Wales for 2026/27 (£2,283.08, based on 2003 property valuation list).',
   },
 };
 
@@ -314,7 +314,7 @@ export const NATIONAL_MINIMUM_WAGE_RATES: MinimumWageAgeBandRate[] = [
 ];
 
 // Statutory Sick Pay (SSP) Rates & Lower Earnings Limit (LEL)
-export const STATUTORY_SICK_PAY_WEEKLY_RATE_2025_26 = 116.75;
+export const STATUTORY_SICK_PAY_WEEKLY_RATE_2025_26 = 118.75;
 export const STATUTORY_SICK_PAY_LOWER_EARNINGS_LIMIT_2025_26 = 125.00;
 export const STATUTORY_SICK_PAY_WAITING_DAYS_DEFAULT = 3;
 export const STATUTORY_SICK_PAY_MAX_WEEKS = 28;
@@ -322,8 +322,10 @@ export const STATUTORY_SICK_PAY_MAX_WEEKS = 28;
 export const STATUTORY_SICK_PAY_WEEKLY_RATE_2024_25 = 116.75;
 export const STATUTORY_SICK_PAY_LOWER_EARNINGS_LIMIT_2024_25 = 123.00;
 
-export const STATUTORY_SICK_PAY_WEEKLY_RATE_2026_27 = 120.35;
-export const STATUTORY_SICK_PAY_LOWER_EARNINGS_LIMIT_2026_27 = 125.00;
+export const STATUTORY_SICK_PAY_WEEKLY_RATE_2026_27 = 123.25;
+// No Lower Earnings Limit for SSP from 6 April 2026 (Employment Rights Act 2025);
+// SSP is the lower of £123.25/week or 80% of average weekly earnings, from day 1.
+export const STATUTORY_SICK_PAY_LOWER_EARNINGS_LIMIT_2026_27 = 0;
 
 export const STATUTORY_SICK_PAY_WEEKLY_RATE = STATUTORY_SICK_PAY_WEEKLY_RATE_2026_27;
 export const STATUTORY_SICK_PAY_LOWER_EARNINGS_LIMIT = STATUTORY_SICK_PAY_LOWER_EARNINGS_LIMIT_2026_27;

@@ -93,7 +93,7 @@ export const SEO: React.FC<SEOProps> = ({
     setMetaTag('name', 'twitter:title', fullTitle);
     setMetaTag('name', 'twitter:description', description);
     setMetaTag('name', 'twitter:image', SITE_CONFIG.defaultSocialImage);
-    setMetaTag('name', 'twitter:site', SITE_CONFIG.twitterHandle);
+    // twitter:site omitted until the @PayWiseUK handle is verified as owned by the site.
 
     // Canonical link tag
     let linkCanonical = document.querySelector('link[rel="canonical"]');
@@ -126,18 +126,9 @@ export const SEO: React.FC<SEOProps> = ({
         name: SITE_CONFIG.siteName,
         url: SITE_CONFIG.domain,
         logo: SITE_CONFIG.logo,
-        sameAs: [
-          SITE_CONFIG.socialLinks.twitter,
-          SITE_CONFIG.socialLinks.linkedin,
-          SITE_CONFIG.socialLinks.github,
-        ].filter(Boolean),
-        contactPoint: {
-          '@type': 'ContactPoint',
-          contactType: 'Customer Support',
-          email: SITE_CONFIG.contactEmail,
-          areaServed: 'GB',
-          availableLanguage: ['en-GB', 'en'],
-        },
+        // sameAs / contactPoint omitted until the social profiles are verified
+        // as owned by the site and a real contact mailbox exists
+        // (contact@paywiseuk.vercel.app is not a real mailbox).
       });
 
       schemas.push({

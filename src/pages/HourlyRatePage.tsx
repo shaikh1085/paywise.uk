@@ -18,8 +18,8 @@ export const HourlyRatePage: React.FC = () => {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
       <SEO
-        title="Hourly to Salary Calculator UK | Wage to Annual Pay"
-        description="Convert hourly pay into annual salary, monthly take-home, and overtime earnings. Free UK wage calculator for workers and contractors."
+        title="Hourly to Salary Calculator UK | PayWise UK"
+        description="Convert hourly pay to annual salary and yearly salary to hourly rate, using 37.5 or 40 hours a week, with monthly and weekly gross pay figures."
         keywords={[
           'hourly to salary calculator UK',
           'hourly wage calculator uk',

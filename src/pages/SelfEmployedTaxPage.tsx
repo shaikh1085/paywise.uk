@@ -86,7 +86,7 @@ export const SelfEmployedTaxPage: React.FC = () => {
           <div className="p-4 rounded-xl bg-[#FAFAFA] dark:bg-[#151515] border border-[#E5E5E5] dark:border-[#2A2A2A] space-y-1.5">
             <h3 className="font-bold text-[#111111] dark:text-[#F5F5F5]">Self Assessment Deadlines</h3>
             <p className="text-[#262626] dark:text-[#D4D4D4] text-xs leading-relaxed">
-              Online tax returns and balancing payments must be submitted to HMRC by 31 January following the end of the tax year (e.g. 31 January 2026 for the 2024/25 tax year).
+              Online tax returns and balancing payments must be submitted to HMRC by 31 January following the end of the tax year (e.g. 31 January 2027 for the 2025/26 tax year).
             </p>
           </div>
         </div>
@@ -103,7 +103,7 @@ export const SelfEmployedTaxPage: React.FC = () => {
             <div className="p-4 rounded-xl bg-[#FAFAFA] dark:bg-[#151515] border border-[#E5E5E5] dark:border-[#2A2A2A] space-y-2">
               <h3 className="font-bold text-[#111111] dark:text-[#F5F5F5]">Class 2 National Insurance (State Pension Credits)</h3>
               <p className="text-[#262626] dark:text-[#D4D4D4] text-xs leading-relaxed">
-                From 6 April 2024, self-employed workers with annual profits at or above the Small Profits Threshold (£6,725) automatically receive qualifying National Insurance credits toward the UK State Pension at £0 cost. If your profits fall below £6,725, you can opt to pay voluntary Class 2 NI (£3.45/week or £179.40/year) to protect your contributory benefits.
+                From 6 April 2024, self-employed workers with annual profits at or above the Small Profits Threshold (£7,105 in 2026/27) have Class 2 treated as paid, so they automatically receive qualifying National Insurance credits toward the UK State Pension at £0 cost. If your profits fall below £7,105, you can opt to pay voluntary Class 2 NI (£3.65/week or £189.80/year in 2026/27) to protect your contributory benefits.
               </p>
             </div>
 
