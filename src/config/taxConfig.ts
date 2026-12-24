@@ -216,7 +216,7 @@ export const UK_TAX_CONFIGS: Record<string, TaxYearConfig> = {
     yearLabel: '2025 / 2026',
     standardPersonalAllowance: 12570,
     personalAllowanceTaperThreshold: 100000,
-    blindPersonsAllowance: 3140,
+    blindPersonsAllowance: 3130,
     marriageAllowanceTransfer: 1260,
     rUKTaxBands: [
       { name: 'Personal Allowance (0%)', thresholdMin: 0, thresholdMax: 12570, rate: 0.0 },
@@ -304,7 +304,7 @@ export const UK_TAX_CONFIGS: Record<string, TaxYearConfig> = {
     yearLabel: '2026 / 2027 (Current)',
     standardPersonalAllowance: 12570,
     personalAllowanceTaperThreshold: 100000,
-    blindPersonsAllowance: 3140,
+    blindPersonsAllowance: 3250,
     marriageAllowanceTransfer: 1260,
     rUKTaxBands: [
       { name: 'Personal Allowance (0%)', thresholdMin: 0, thresholdMax: 12570, rate: 0.0 },

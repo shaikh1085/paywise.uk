@@ -259,7 +259,7 @@ export function generateSalaryInsights(
 
   // 4. Things to Check
   const checkBullets: string[] = [
-    `Tax Code Accuracy: This calculation assumes tax code ${input.taxCode.toUpperCase()}. Standard single-job tax code for 2025/2026 is 1257L. You may wish to check your HMRC online personal tax account or payslip if you have taxable company benefits, multiple employments, or underpaid tax from previous years.`,
+    `Tax Code Accuracy: This calculation assumes tax code ${input.taxCode.toUpperCase()}. Standard single-job tax code for 2026/2027 is 1257L. You may wish to check your HMRC online personal tax account or payslip if you have taxable company benefits, multiple employments, or underpaid tax from previous years.`,
     `Scottish Tax Residency: You have selected "${regionLabel}". You may wish to verify that HMRC has your current primary residential address registered correctly, as Scottish income tax applies based on your main residence.`,
   ];
 

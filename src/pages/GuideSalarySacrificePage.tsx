@@ -17,8 +17,8 @@ export const GuideSalarySacrificePage: React.FC = () => {
   return (
     <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
       <SEO
-        title="What is Salary Sacrifice? UK Guide to Tax & NI Savings"
-        description="Learn how UK salary sacrifice schemes work for pensions, electric cars and cycle to work. Calculate tax and National Insurance savings."
+        title="Salary Sacrifice 2026/27: Tax & NI Savings Explained | PayWise UK"
+        description="Salary sacrifice swaps gross pay for a pension, EV or cycle benefit before tax. Basic-rate taxpayers save 28p in tax and NI per £1 sacrificed in 2026/27."
         keywords={[
           'what is salary sacrifice UK',
           'salary sacrifice pension guide',
@@ -30,7 +30,7 @@ export const GuideSalarySacrificePage: React.FC = () => {
         ogType="article"
         isArticle={true}
         articleDatePublished="2025-04-06"
-        articleDateModified="2026-04-06"
+        articleDateModified="2026-12-23"
         faqs={SALARY_SACRIFICE_FAQS}
         breadcrumbs={breadcrumbs}
       />
@@ -49,6 +49,50 @@ export const GuideSalarySacrificePage: React.FC = () => {
           Salary sacrifice is a formal, HMRC-recognised contractual arrangement where you agree to reduce your gross cash salary in exchange for non-cash workplace benefits.
         </p>
       </header>
+
+      <div className="border border-[#E5E5E5] dark:border-[#2A2A2A] bg-white dark:bg-[#171717] rounded-2xl p-6 sm:p-8 shadow-[0_8px_30px_rgba(0,0,0,0.06)] dark:shadow-[0_10px_35px_rgba(0,0,0,0.35)] space-y-4">
+        <h2 className="text-lg sm:text-xl font-bold text-[#111111] dark:text-[#F5F5F5]">
+          Salary Sacrifice in 2026/27: Quick Answer
+        </h2>
+        <p className="text-xs sm:text-sm text-[#262626] dark:text-[#D4D4D4] leading-relaxed">
+          Salary sacrifice is an agreement to give up part of your gross salary in exchange for a non-cash benefit — usually a pension contribution, an electric car, or a cycle-to-work bike. Because your contractual pay falls before tax is worked out, you save both Income Tax and employee National Insurance. In 2026/27 a basic-rate taxpayer saves 28p for every £1 sacrificed (20% tax + 8% NI); a higher-rate taxpayer saves 42p (40% tax + 2% NI). Rates checked against GOV.UK/HMRC, December 2026.
+        </p>
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs sm:text-sm text-left">
+            <thead>
+              <tr className="border-b border-[#E5E5E5] dark:border-[#2A2A2A]">
+                <th className="py-2 pr-3 font-bold text-[#111111] dark:text-[#F5F5F5]">Salary</th>
+                <th className="py-2 pr-3 font-bold text-[#111111] dark:text-[#F5F5F5]">Sacrifice</th>
+                <th className="py-2 pr-3 font-bold text-[#111111] dark:text-[#F5F5F5]">Tax saved</th>
+                <th className="py-2 pr-3 font-bold text-[#111111] dark:text-[#F5F5F5]">NI saved</th>
+                <th className="py-2 pr-3 font-bold text-[#111111] dark:text-[#F5F5F5]">Total saved</th>
+                <th className="py-2 font-bold text-[#111111] dark:text-[#F5F5F5]">Take-home falls by</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#262626] dark:text-[#D4D4D4]">
+              <tr className="border-b border-[#E5E5E5] dark:border-[#2A2A2A]">
+                <td className="py-2 pr-3">£40,000</td>
+                <td className="py-2 pr-3">£200/month (£2,400/yr)</td>
+                <td className="py-2 pr-3">£480/yr</td>
+                <td className="py-2 pr-3">£192/yr</td>
+                <td className="py-2 pr-3">£672/yr</td>
+                <td className="py-2">£144/month</td>
+              </tr>
+              <tr>
+                <td className="py-2 pr-3">£60,000</td>
+                <td className="py-2 pr-3">£300/month (£3,600/yr)</td>
+                <td className="py-2 pr-3">£1,440/yr</td>
+                <td className="py-2 pr-3">£72/yr</td>
+                <td className="py-2 pr-3">£1,512/yr</td>
+                <td className="py-2">£174/month</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-[#262626] dark:text-[#D4D4D4] leading-relaxed">
+          Worked examples use England, Wales and Northern Ireland tax rates. Scotland has different Income Tax rates and bands, so savings there will differ.
+        </p>
+      </div>
 
       <div className="border border-[#E5E5E5] dark:border-[#2A2A2A] bg-white dark:bg-[#171717] rounded-2xl p-6 sm:p-8 shadow-[0_8px_30px_rgba(0,0,0,0.06)] dark:shadow-[0_10px_35px_rgba(0,0,0,0.35)] space-y-6">
         <div>
@@ -71,7 +115,7 @@ export const GuideSalarySacrificePage: React.FC = () => {
           <div className="p-4 rounded-xl bg-[#FAFAFA] dark:bg-[#151515] border border-[#E5E5E5] dark:border-[#2A2A2A] space-y-1.5">
             <h3 className="font-bold text-[#111111] dark:text-[#F5F5F5]">Electric Vehicles (EVs)</h3>
             <p className="text-[#262626] dark:text-[#D4D4D4] text-xs leading-relaxed">
-              Lease a brand new electric car from pre-tax gross salary, paying only a modest 2% Benefit-in-Kind (BiK) rate.
+              Lease a brand new electric car from pre-tax gross salary, paying Benefit-in-Kind tax on just 4% of the car's list price in 2026/27.
             </p>
           </div>
 

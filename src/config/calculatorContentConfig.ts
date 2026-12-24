@@ -67,7 +67,7 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
     howItWorks: {
       title: 'How UK Income Tax is Estimated',
       paragraphs: [
-        'In the UK, Income Tax is charged on taxable earnings that exceed your tax-free Personal Allowance (£12,570 for the 2024/25 and 2025/26 tax years). Earnings above the allowance are taxed in progressive bands according to where you live in the UK.',
+        'In the UK, Income Tax is charged on taxable earnings that exceed your tax-free Personal Allowance (£12,570 for the 2026/27 tax year). Earnings above the allowance are taxed in progressive bands according to where you live in the UK.',
         'If your adjusted net income exceeds £100,000, your Personal Allowance is reduced by £1 for every £2 of income above £100,000, disappearing completely at £125,140. This creates an effective 60% marginal tax rate on income between £100,000 and £125,140.',
         'Workplace pension contributions and salary sacrifice reduce your taxable earnings before Income Tax is applied, lowering your total tax bill and helping preserve your Personal Allowance.',
       ],
@@ -117,8 +117,8 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
         answer: 'You pay 0% on earnings within your tax-free Personal Allowance (£12,570). In England, Wales and Northern Ireland, earnings between £12,571 and £50,270 are taxed at 20% (Basic Rate), earnings between £50,271 and £125,140 are taxed at 40% (Higher Rate), and earnings over £125,140 are taxed at 45% (Additional Rate). In Scotland, a 6-band progressive system applies with rates from 19% to 48%.',
       },
       {
-        question: 'What is the standard UK Personal Allowance for 2025/26?',
-        answer: 'The standard UK Personal Allowance is £12,570 for the 2024/25 and 2025/26 tax years. This means you can earn up to £12,570 per year before paying any Income Tax, represented by the standard tax code 1257L.',
+        question: 'What is the standard UK Personal Allowance for 2026/27?',
+        answer: 'The standard UK Personal Allowance is £12,570 for the 2026/27 tax year. This means you can earn up to £12,570 per year before paying any Income Tax, represented by the standard tax code 1257L.',
       },
       {
         question: 'What is the 60% tax trap between £100,000 and £125,140?',
@@ -214,8 +214,8 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
     },
     faqs: [
       {
-        question: 'What is the employee National Insurance rate for 2025/26?',
-        answer: 'For the 2024/25 and 2025/26 tax years, the main rate of Class 1 employee National Insurance is 8% on earnings between £12,570 and £50,270 per year. Earnings above £50,270 are subject to a 2% rate.',
+        question: 'What is the employee National Insurance rate for 2026/27?',
+        answer: 'For the 2026/27 tax year, the main rate of Class 1 employee National Insurance is 8% on earnings between £12,570 and £50,270 per year. Earnings above £50,270 are subject to a 2% rate.',
       },
       {
         question: 'At what salary do I start paying National Insurance?',
@@ -235,7 +235,7 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
       },
       {
         question: 'What is the Lower Earnings Limit for National Insurance?',
-        answer: 'The Lower Earnings Limit (LEL) is £6,396 per year (£125 per week in 2025/26). If you earn between the LEL and the Primary Threshold (£12,570), you pay 0% NI but still earn National Insurance credits towards your UK State Pension.',
+        answer: 'The Lower Earnings Limit (LEL) is £6,708 per year (£129 per week in 2026/27). If you earn between the LEL and the Primary Threshold (£12,570), you pay 0% NI but still earn National Insurance credits towards your UK State Pension.',
       },
     ],
     relatedCalculators: [
@@ -376,13 +376,13 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
       ],
     },
     assumptions: [
-      'Applies the 15.0% rate above £5,000 Secondary Threshold for 2025/26 (13.8% above £9,100 for 2024/25).',
+      'Applies the 15.0% rate above the £5,000 Secondary Threshold for 2026/27 (the rate and threshold have applied since 6 April 2025).',
       'Employment Allowance of £10,500 per year can be applied to reduce total employer NI for eligible employers.',
       'Workplace auto-enrolment employer pension contributions are modelled at statutory minimum 3% of qualifying earnings (or custom employer rate).',
       'Does not include employer liability insurance, equipment, recruitment or overhead costs.',
     ],
     practicalExample: {
-      title: 'Practical Example: Employing a Staff Member on £35,000 in 2025/26',
+      title: 'Practical Example: Employing a Staff Member on £35,000 in 2026/27',
       scenario: 'A business pays an employee £35,000 gross salary and provides a statutory 3% employer pension contribution (£862.80) with no Employment Allowance.',
       breakdown: [
         { label: 'Employee Gross Salary', value: '£35,000.00' },
@@ -397,12 +397,12 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
     },
     faqs: [
       {
-        question: 'What is the employer National Insurance rate for 2025/26?',
+        question: 'What is the employer National Insurance rate for 2026/27?',
         answer: 'From 6 April 2025, the standard employer Class 1 National Insurance rate is 15.0% on employee earnings above the Secondary Threshold of £5,000 per year (£417 per month / £96 per week).',
       },
       {
-        question: 'What is the Employment Allowance for 2025/26?',
-        answer: 'The Employment Allowance is £10,500 per year from 6 April 2025 (increased from £5,000 in 2024/25). It allows eligible businesses and charities to reduce their cumulative employer National Insurance liability by up to £10,500 across the tax year.',
+        question: 'What is the Employment Allowance for 2026/27?',
+        answer: 'The Employment Allowance is £10,500 per year in 2026/27 (it increased from £5,000 to £10,500 on 6 April 2025). It allows eligible businesses and charities to reduce their cumulative employer National Insurance liability by up to £10,500 across the tax year.',
       },
       {
         question: 'Who is eligible for the Employment Allowance?',
@@ -486,8 +486,8 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
     },
     faqs: [
       {
-        question: 'What are the UK dividend tax rates for 2025/26?',
-        answer: 'For 2024/25 and 2025/26, UK dividend tax rates are 8.75% (Basic Rate), 33.75% (Higher Rate), and 39.35% (Additional Rate). These rates apply across England, Wales, Northern Ireland, and Scotland.',
+        question: 'What are the UK dividend tax rates for 2026/27?',
+        answer: 'For 2026/27, UK dividend tax rates are 10.75% (Basic Rate), 35.75% (Higher Rate), and 39.35% (Additional Rate), after the £500 Dividend Allowance. These rates apply across England, Wales, Northern Ireland, and Scotland.',
       },
       {
         question: 'How much is the tax-free Dividend Allowance?',
@@ -754,7 +754,7 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
     },
     faqs: [
       {
-        question: 'What is the annual ISA allowance for 2025/26?',
+        question: 'What is the annual ISA allowance for 2026/27?',
         answer: 'The UK annual ISA allowance is £20,000 per tax year for adults aged 18 and over. This allowance applies across all qualifying ISA types combined.',
       },
       {
@@ -913,7 +913,7 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
       title: 'How UK Capital Gains Tax is Estimated',
       paragraphs: [
         'Capital Gains Tax is charged on the profit (gain) made when you sell or dispose of an asset that has increased in value, rather than the total amount of money you receive.',
-        'You only pay CGT on gains above the statutory Annual Exempt Amount (£3,000 for individuals in 2024/25 and 2025/26). You can deduct allowable costs (such as legal fees, stamp duty, broker commissions, and capital improvements) and allowable capital losses from previous years.',
+        'You only pay CGT on gains above the statutory Annual Exempt Amount (£3,000 for individuals in 2026/27). You can deduct allowable costs (such as legal fees, stamp duty, broker commissions, and capital improvements) and allowable capital losses from previous years.',
         'Following the Autumn Budget 2024, CGT rates for standard assets (shares, funds, crypto) and residential property are aligned at 18% for Basic Rate taxpayers and 24% for Higher and Additional Rate taxpayers.',
       ],
     },
@@ -939,7 +939,7 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
     },
     faqs: [
       {
-        question: 'What are the UK Capital Gains Tax rates for 2025/26?',
+        question: 'What are the UK Capital Gains Tax rates for 2026/27?',
         answer: 'Following the Autumn Budget, Capital Gains Tax rates are 18% for Basic Rate taxpayers and 24% for Higher and Additional Rate taxpayers across both standard assets (shares, funds, crypto) and residential property.',
       },
       {
@@ -1634,7 +1634,7 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
         answer: 'You qualify for statutory redundancy pay if you are legally classified as an employee and have worked continuously for your employer for at least 2 full years (104 weeks).',
       },
       {
-        question: 'What is the UK statutory weekly pay cap for redundancy in 2025/26?',
+        question: 'What is the UK statutory weekly pay cap for redundancy in 2026/27?',
         answer: 'The statutory weekly pay cap is set by the UK government (£751 per week from 6 April 2026, updated annually each April; £719 in 2025/26). If your actual weekly pay is higher, calculations use the capped amount.',
       },
       {
@@ -1750,7 +1750,7 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
       },
       {
         question: 'What happened to Class 2 National Insurance?',
-        answer: 'From 6 April 2024, self-employed workers with profits above £12,570 no longer pay compulsory Class 2 National Insurance, saving £179.40/year while still earning State Pension qualifying years.',
+        answer: 'From 6 April 2024, compulsory Class 2 National Insurance was abolished. In 2026/27, self-employed workers with profits at or above the Small Profits Threshold (£7,105) have Class 2 treated as paid, so the year still counts towards their State Pension at no cost. Below £7,105, voluntary Class 2 costs £3.65 per week (£189.80 per year).',
       },
       {
         question: 'What is the £1,000 Trading Allowance?',
@@ -1990,7 +1990,7 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
       },
       {
         question: 'What is a typical credit card APR in the UK?',
-        answer: 'As of 2025/2026, typical representative credit card APRs in the UK range from 21.9% to 29.9%, with the average hovering around 24.9% for standard credit cards. Specialist credit builder cards can exceed 34.9%.',
+        answer: 'Typical representative credit card APRs in the UK often range from around 21.9% to 29.9%, and 24.9% is a common representative APR for standard credit cards — check your own card agreement for your exact rate. Specialist credit builder cards can exceed 34.9%.',
       },
       {
         question: 'How is daily interest calculated on a UK credit card?',
@@ -2072,7 +2072,7 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
       title: 'How UK Child Benefit & The High Income Charge Work',
       paragraphs: [
         'Child Benefit is a tax-free payment made to parents or guardians responsible for raising a child under 16 (or under 20 if in approved full-time education or training).',
-        'Payments are £26.05 per week for the eldest or only child and £17.25 per week for each additional child for the 2025/26 tax year (£25.60 and £16.95 for 2024/25).',
+        'Payments are £27.05 per week for the eldest or only child and £17.90 per week for each additional child for the 2026/27 tax year (£26.05 and £17.25 in 2025/26).',
         'Under the updated High Income Child Benefit Charge (HICBC) rules, if either parent earns over £60,000 adjusted net income, a tax charge claws back 1% of the benefit for every £200 earned above £60,000, resulting in a 100% clawback at £80,000.',
       ],
       steps: [
@@ -2116,12 +2116,12 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
     },
     faqs: [
       {
-        question: 'What is the Child Benefit threshold for 2025/26?',
+        question: 'What is the Child Benefit threshold for 2026/27?',
         answer: 'The High Income Child Benefit Charge begins when the higher earner in a household has an adjusted net income over £60,000 (increased from £50,000 in April 2024). The benefit is fully clawed back when income reaches £80,000 (previously £60,000).',
       },
       {
         question: 'How much is Child Benefit in the UK?',
-        answer: 'For the 2025/26 tax year, Child Benefit is £26.05 per week for the eldest or only child (£1,354.60/year) and £17.25 per week for each additional child (£897.00/year).',
+        answer: 'For the 2026/27 tax year, Child Benefit is £27.05 per week for the eldest or only child (£1,406.60/year) and £17.90 per week for each additional child (£930.80/year).',
       },
       {
         question: 'Can pension contributions eliminate the High Income Child Benefit Charge?',

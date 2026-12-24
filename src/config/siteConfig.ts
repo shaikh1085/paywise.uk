@@ -20,7 +20,7 @@ export const SITE_CONFIG = {
   twitterHandle: '@PayWiseUK',
   // SINGLE SOURCE for "last updated" — Footer and taxConfig both read this
   // value (taxConfig mirrors it, see TAX_CONFIG_METADATA). Change it here only.
-  lastUpdated: '26 October 2026',
+  lastUpdated: '23 December 2026',
   // NATIVE_BANNER_ENABLED: enables ONLY the 4-box NativeBanner unit
   // (profitableratecpmnetwork invoke.js, kept unit) below the Take-Home
   // calculator. The other two ad scripts from the old setup were DELETED

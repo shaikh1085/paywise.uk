@@ -337,11 +337,15 @@ export const SALARY_SACRIFICE_FAQS: FaqItem[] = [
   },
   {
     question: 'How does electric vehicle (EV) salary sacrifice work?',
-    answer: 'You sacrifice a portion of your monthly pre-tax salary to lease a brand new electric car. While you pay a low Benefit in Kind (BiK) company car tax (currently 2% or 3%), you save up to 40%–45% Income Tax and National Insurance on the lease, insurance, and maintenance costs.',
+    answer: 'You sacrifice a portion of your monthly pre-tax salary to lease a brand new electric car. While you pay Benefit in Kind (BiK) company car tax on just 4% of the car's list price in 2026/27, you save up to 40%–45% Income Tax and National Insurance on the lease, insurance, and maintenance costs.',
   },
   {
     question: 'Can salary sacrifice help avoid the £100k tax trap or Child Benefit charge?',
     answer: 'Yes! Salary sacrifice reduces your Adjusted Net Income. If you earn £110,000, sacrificing £10,000 into your pension restores your full £12,570 Personal Allowance and prevents the 60% effective tax rate.',
+  },
+  {
+    question: 'Does salary sacrifice change in April 2029?',
+    answer: 'For pensions, yes. From 6 April 2029 only the first £2,000 a year sacrificed into a pension stays free of National Insurance; employee and employer NI will apply above that. Income Tax relief does not change, and the current rules apply in full until then.',
   },
   {
     question: 'Does salary sacrifice affect mortgage applications or life cover?',
@@ -615,7 +619,7 @@ export const SELF_EMPLOYED_FAQS: FaqItem[] = [
   },
   {
     question: 'What is Class 2 National Insurance?',
-    answer: 'Class 2 National Insurance is a flat-rate contribution that historically qualified self-employed workers for state benefits including the State Pension. From 6 April 2024, self-employed individuals with profits at or above the Small Profits Threshold (£6,725 per year) automatically receive National Insurance credits at zero cost (£0 charge). If your net profit is below £6,725, you do not have to pay anything, but you can choose to make voluntary Class 2 contributions (£3.45 per week / £179.40 per year) to protect your State Pension record.',
+    answer: 'Class 2 National Insurance is a flat-rate contribution that historically qualified self-employed workers for state benefits including the State Pension. From 6 April 2024, self-employed individuals with profits at or above the Small Profits Threshold (£7,105 per year in 2026/27) have Class 2 treated as paid, so they receive National Insurance credits at zero cost (£0 charge). If your net profit is below £7,105, you do not have to pay anything, but you can choose to make voluntary Class 2 contributions (£3.65 per week / £189.80 per year in 2026/27) to protect your State Pension record.',
   },
   {
     question: 'What is Class 4 National Insurance?',
@@ -828,11 +832,11 @@ export const NET_TO_GROSS_FAQS: FaqItem[] = [
   },
   {
     question: 'What is the gross salary needed for £2,000 per month take-home?',
-    answer: 'For the 2025/26 tax year with a standard 1257L tax code, no pension contributions, and no student loan, a gross salary of approximately £27,700 per year is needed to achieve a net take-home pay of £2,000 per month. This varies depending on your region, pension contributions, and student loan plan.',
+    answer: 'For the 2026/27 tax year with a standard 1257L tax code, no pension contributions, and no student loan, a gross salary of approximately £28,450 per year is needed to achieve a net take-home pay of £2,000 per month. This varies depending on your region, pension contributions, and student loan plan.',
   },
   {
     question: 'What is the gross salary needed for £3,000 per month take-home?',
-    answer: 'For the 2025/26 tax year with a standard 1257L tax code and no pension or student loan deductions, a gross salary of approximately £45,000 to £46,000 per year is needed to achieve a net take-home of £3,000 per month. The exact figure depends on your tax region, pension type, and student loan repayment plan.',
+    answer: 'For the 2026/27 tax year with a standard 1257L tax code and no pension or student loan deductions, a gross salary of approximately £45,000 to £46,000 per year is needed to achieve a net take-home of £3,000 per month. The exact figure depends on your tax region, pension type, and student loan repayment plan.',
   },
   {
     question: 'Does the region (Scotland, Wales, England) affect the gross salary needed?',
@@ -933,7 +937,7 @@ export const MATERNITY_FAQS: FaqItem[] = [
   },
   {
     question: 'What if I am self-employed or do not qualify for SMP?',
-    answer: 'If you are self-employed or do not qualify for Statutory Maternity Pay, you may be eligible for Maternity Allowance instead. Maternity Allowance is paid by the government (not your employer) at up to £187.18 per week (2025/26) for up to 39 weeks, and is available to self-employed people and those who do not meet the SMP employment criteria. You apply for Maternity Allowance through the DWP using form MA1.',
+    answer: 'If you are self-employed or do not qualify for Statutory Maternity Pay, you may be eligible for Maternity Allowance instead. Maternity Allowance is paid by the government (not your employer) at up to £194.32 per week (2026/27) for up to 39 weeks, and is available to self-employed people and those who do not meet the SMP employment criteria. You apply for Maternity Allowance through the DWP using form MA1.',
   },
 ];
 
@@ -982,8 +986,8 @@ export const SICK_PAY_FAQS: FaqItem[] = [
     answer: 'From 6 April 2026 (Employment Rights Act 2025) there is no lower earnings limit for SSP and no waiting days: SSP is paid from the first qualifying day at the lower of £123.25 per week or 80% of your average weekly earnings. You must be classed as an employee/worker who has done work for an employer, and you must tell your employer within their deadline or within 7 days. (Before 6 April 2026, SSP required average earnings of at least the Lower Earnings Limit and 3 unpaid waiting days.)',
   },
   {
-    question: 'What are SSP waiting days?',
-    answer: 'Under UK statutory rules, you are not paid SSP for the first 3 "qualifying days" of sickness in a period of incapacity for work (PIW). These are known as waiting days. You start receiving SSP from the 4th qualifying day off work. However, if your sickness period is linked to a previous one within 8 weeks, you do not have to serve waiting days again.',
+    question: 'Are there SSP waiting days?',
+    answer: 'No — not since 6 April 2026. Statutory Sick Pay is now paid from your first qualifying day of sickness, with no unpaid waiting days and no Lower Earnings Limit. Before 6 April 2026, the first 3 qualifying days were unpaid "waiting days" and SSP only started from the 4th qualifying day.',
   },
   {
     question: 'How long can you receive Statutory Sick Pay for?',
@@ -995,7 +999,7 @@ export const SICK_PAY_FAQS: FaqItem[] = [
   },
   {
     question: 'How does a linked period of sickness work for SSP?',
-    answer: 'If you have multiple periods of sickness of 4 or more days in a row that are 8 weeks or less apart, they are treated as "linked". For linked periods, you only serve the 3 unpaid waiting days once during the first period. Any subsequent linked sickness period pays SSP from day 1, counting towards your overall 28-week maximum allowance.',
+    answer: 'If you have multiple periods of sickness of 4 or more days in a row that are 8 weeks or less apart, they are treated as "linked" and count towards the same overall 28-week maximum SSP allowance. Since 6 April 2026 there are no unpaid waiting days, so SSP is paid from the first qualifying day of each period.',
   },
 ];
 
@@ -1014,7 +1018,7 @@ export const MARRIAGE_ALLOWANCE_FAQS: FaqItem[] = [
   },
   {
     question: 'Can I backdate a Marriage Allowance claim?',
-    answer: 'Yes! You can backdate your Marriage Allowance claim by up to 4 previous tax years (currently 2021/22, 2022/23, 2023/24, and 2024/25) as long as you were eligible in those years. A successful backdated claim can result in a lump sum tax refund of up to £1,250+ sent directly to the recipient partner by HMRC via cheque or bank transfer.',
+    answer: 'Yes! You can backdate your Marriage Allowance claim to 6 April 2022 (the 2022/23 tax year onwards), as long as you were eligible in those years. The saving is up to £252 per tax year, so a backdated claim can result in a lump sum tax refund from HMRC, paid to the recipient partner by bank transfer or cheque.',
   },
   {
     question: 'What happens to Marriage Allowance if we divorce or separate?',
