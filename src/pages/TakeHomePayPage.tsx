@@ -18,8 +18,8 @@ export const TakeHomePayPage: React.FC = () => {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
       <SEO
-        title="Take-Home Pay Calculator UK | Estimate Net Salary"
-        description="Estimate your UK take-home pay by salary, tax region, pension and student loan plan. See Income Tax, National Insurance and net pay estimates."
+        title="Take-Home Pay Calculator UK 2026/27"
+        description="See your 2026/27 take-home pay after Income Tax and National Insurance. Enter salary, pension and student loan to get monthly and yearly net pay."
         keywords={[
           'take-home pay calculator UK',
           'uk salary calculator',

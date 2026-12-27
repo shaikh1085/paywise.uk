@@ -52,8 +52,8 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
   income_tax: {
     slug: 'income-tax-calculator',
     canonicalUrl: 'https://paywiseuk.vercel.app/income-tax-calculator',
-    seoTitle: 'Income Tax Calculator UK | Estimate Your Tax',
-    metaDescription: 'Estimate UK Income Tax from your annual salary, tax region, tax code, pension and other taxable income. Results are estimates only.',
+    seoTitle: 'Income Tax Calculator UK | 2026/27 Rates',
+    metaDescription: 'Work out UK Income Tax for 2026/27: 0% to £12,570, 20% to £50,270, 40% above. See tax on your salary, Scottish bands and pension relief.',
     h1: 'Income Tax Calculator UK',
     primaryKeyword: 'income tax calculator UK',
     secondaryKeywords: [
@@ -113,36 +113,28 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
     },
     faqs: [
       {
-        question: 'How much Income Tax will I pay on my salary in the UK?',
-        answer: 'You pay 0% on earnings within your tax-free Personal Allowance (£12,570). In England, Wales and Northern Ireland, earnings between £12,571 and £50,270 are taxed at 20% (Basic Rate), earnings between £50,271 and £125,140 are taxed at 40% (Higher Rate), and earnings over £125,140 are taxed at 45% (Additional Rate). In Scotland, a 6-band progressive system applies with rates from 19% to 48%.',
+        question: 'How much Income Tax do I pay on £35,000?',
+        answer: 'On £35,000 in England, Wales or Northern Ireland in 2026/27, Income Tax is £4,486 for the year, assuming the standard Personal Allowance. The first £12,570 is tax-free, and the remaining £22,430 is taxed at the 20% basic rate. National Insurance is charged separately on top of this amount.',
       },
       {
-        question: 'What is the standard UK Personal Allowance for 2026/27?',
-        answer: 'The standard UK Personal Allowance is £12,570 for the 2026/27 tax year. This means you can earn up to £12,570 per year before paying any Income Tax, represented by the standard tax code 1257L.',
+        question: 'What are the UK Income Tax rates for 2026/27?',
+        answer: 'For 2026/27 in England, Wales and Northern Ireland, Income Tax is 0% on the first £12,570, 20% from £12,571 to £50,270, 40% from £50,271 to £125,140, and 45% above £125,140. Scotland sets its own six bands on earnings, with rates from 19% to 48% instead.',
       },
       {
-        question: 'What is the 60% tax trap between £100,000 and £125,140?',
-        answer: 'When your adjusted net income exceeds £100,000, your Personal Allowance is reduced by £1 for every £2 earned above £100,000. This taper adds an effective 20% tax penalty on top of the 40% Higher Rate, creating a combined 60% effective marginal Income Tax rate on the slice of earnings between £100,000 and £125,140.',
+        question: 'How much can I earn before paying Income Tax?',
+        answer: 'Most people can earn £12,570 a year before paying Income Tax in 2026/27, thanks to the standard Personal Allowance, shown by tax code 1257L. Your allowance can be lower if you owe tax, receive taxable benefits, or earn over £100,000, and higher if you claim Marriage Allowance or expenses.',
       },
       {
-        question: 'How do Scottish Income Tax bands differ from the rest of the UK?',
-        answer: 'Scotland operates a devolved 6-band system: Starter Rate (19%), Basic Rate (20%), Intermediate Rate (21%), Higher Rate (42%), Advanced Rate (45%), and Top Rate (48%). Scottish taxpayers paying above £28,850 generally pay slightly more Income Tax than equivalent earners in England, Wales, or Northern Ireland.',
+        question: 'What happens to my Personal Allowance over £100,000?',
+        answer: 'Above £100,000, your Personal Allowance falls by £1 for every £2 of adjusted net income, so it disappears completely at £125,140. That taper creates an effective 60% Income Tax rate on earnings between £100,000 and £125,140, before National Insurance. Pension contributions can reduce adjusted net income and restore some allowance.',
       },
       {
-        question: 'How do pension contributions reduce my Income Tax bill?',
-        answer: 'Workplace pension contributions made via salary sacrifice or net pay reduce your taxable income before Income Tax is calculated. For relief-at-source pensions (such as a personal SIPP), your provider claims 20% basic rate relief directly, and higher rate taxpayers claim the remaining 20% or 25% tax relief through an HMRC Self Assessment tax return or tax code adjustment.',
+        question: 'Is Income Tax different in Scotland?',
+        answer: 'Yes, Scotland sets its own Income Tax bands and rates on earnings, pensions and rental income, while the Personal Allowance stays £12,570. In 2026/27 Scottish rates run from 19% to 48% across six bands, and the 42% higher rate starts at £43,663. Savings and dividend income still use UK-wide rates.',
       },
       {
-        question: 'What is the difference between Income Tax and National Insurance?',
-        answer: 'Income Tax is a progressive tax on all taxable earnings, pensions, savings interest and dividends that funds general government spending. National Insurance is a separate statutory contribution deducted from earned employment or self-employed profits that builds entitlement to the UK State Pension and specific state benefits.',
-      },
-      {
-        question: 'How does Marriage Allowance affect my Income Tax?',
-        answer: 'Marriage Allowance allows a spouse or civil partner who earns less than the Personal Allowance (£12,570) to transfer £1,260 of their unused allowance to their higher-earning partner, provided the recipient pays tax at the Basic Rate. This can reduce the recipient partner\'s annual Income Tax bill by up to £252.',
-      },
-      {
-        question: 'Can bonuses push me into a higher Income Tax bracket?',
-        answer: 'Yes, bonuses are treated as standard employment earnings and taxed via PAYE. If a bonus pushes your cumulative earnings over £50,270 (or £100,000), the portion exceeding that threshold is taxed at the higher marginal rate (40% or 60% effective rate). Only the earnings above the threshold are taxed at the higher rate, not your entire salary.',
+        question: 'How do pension contributions reduce my Income Tax?',
+        answer: 'Pension contributions cut your tax bill by reducing taxable income or attracting tax relief. With salary sacrifice or net-pay schemes, contributions come out before tax, saving 20% or 40% straight away. With relief at source, your provider adds 20% basic-rate relief, and higher-rate taxpayers claim the extra relief from HMRC.',
       },
     ],
     relatedCalculators: [
@@ -173,8 +165,8 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
   national_insurance: {
     slug: 'national-insurance-calculator',
     canonicalUrl: 'https://paywiseuk.vercel.app/national-insurance-calculator',
-    seoTitle: 'National Insurance Calculator UK | Estimate Contributions',
-    metaDescription: 'Estimate employee National Insurance contributions from your salary and pay frequency in the UK. Results are for general guidance only.',
+    seoTitle: 'National Insurance Calculator UK 2026/27',
+    metaDescription: 'Calculate employee National Insurance for 2026/27: 8% between £12,570 and £50,270, 2% above. See weekly, monthly and yearly deductions from pay.',
     h1: 'National Insurance Calculator UK',
     primaryKeyword: 'National Insurance calculator UK',
     secondaryKeywords: [
@@ -214,28 +206,28 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
     },
     faqs: [
       {
+        question: 'How much National Insurance do I pay on £35,000?',
+        answer: 'On £35,000 in 2026/27, employee National Insurance is about £1,794 a year, or £150 a month, if you are paid evenly. You pay nothing on the first £12,570, then 8% on earnings above that up to £50,270. Income Tax is deducted separately, so your payslip shows both amounts.',
+      },
+      {
         question: 'What is the employee National Insurance rate for 2026/27?',
-        answer: 'For the 2026/27 tax year, the main rate of Class 1 employee National Insurance is 8% on earnings between £12,570 and £50,270 per year. Earnings above £50,270 are subject to a 2% rate.',
+        answer: 'Employees pay Class 1 National Insurance at 8% on earnings between £12,570 and £50,270 a year in 2026/27, and 2% on earnings above £50,270. Nothing is charged below £12,570, which is £242 a week or £1,048 a month. The same rates apply across the whole UK, including Scotland.',
       },
       {
-        question: 'At what salary do I start paying National Insurance?',
-        answer: 'You start paying employee Class 1 National Insurance once your earnings exceed the Primary Threshold of £12,570 per year (equivalent to £1,047.50 per month or £241.73 per week).',
+        question: 'When do I start paying National Insurance?',
+        answer: 'You start paying employee National Insurance once earnings pass £242 a week, £1,048 a month, or £12,570 a year in 2026/27. Earnings between £129 and £242 a week still count towards your State Pension record even though you pay nothing, which helps protect future benefit entitlement without any deduction.',
       },
       {
-        question: 'Do pension contributions reduce my National Insurance?',
-        answer: 'Only salary sacrifice pension contributions reduce National Insurance. Personal pension contributions or standard relief-at-source contributions do not reduce your National Insurance liability.',
+        question: 'Do I pay National Insurance after State Pension age?',
+        answer: 'No, employees stop paying National Insurance once they reach State Pension age, even if they keep working. Your employer may still pay employer contributions on your earnings, but nothing is deducted from your own pay for National Insurance. Income Tax still applies as normal, so your take-home pay usually rises.',
       },
       {
-        question: 'Do I pay National Insurance after reaching State Pension age?',
-        answer: 'No, employees who have reached UK State Pension age do not pay Class 1 employee National Insurance on their earnings (Category C), although employers must continue paying employer National Insurance.',
+        question: 'What is the difference between Income Tax and National Insurance?',
+        answer: 'Income Tax funds general government spending and applies to earnings, pensions, savings and dividends, while National Insurance is charged only on earnings and self-employed profits. National Insurance payments build entitlement to the State Pension and some benefits. Both appear as separate deductions on your payslip and use different rates and thresholds.',
       },
       {
-        question: 'Is National Insurance calculated per pay period or per year?',
-        answer: 'For standard employees, National Insurance is calculated per pay period (weekly or monthly) with no end-of-year reconciliation. For company directors, NI is calculated on an annualised cumulative basis.',
-      },
-      {
-        question: 'What is the Lower Earnings Limit for National Insurance?',
-        answer: 'The Lower Earnings Limit (LEL) is £6,708 per year (£129 per week in 2026/27). If you earn between the LEL and the Primary Threshold (£12,570), you pay 0% NI but still earn National Insurance credits towards your UK State Pension.',
+        question: 'Do I pay National Insurance on a second job?',
+        answer: 'Yes, but each job is assessed separately for employee National Insurance, unlike Income Tax, which looks at your total income. That means you get a fresh £12,570 threshold in each employment, so two part-time jobs can mean less National Insurance overall than one job paying the same combined salary.',
       },
     ],
     relatedCalculators: [
@@ -261,8 +253,8 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
   tax_code: {
     slug: 'tax-code-calculator',
     canonicalUrl: 'https://paywiseuk.vercel.app/tax-code-calculator',
-    seoTitle: 'Tax Code Calculator UK | Understand Your Tax Code',
-    metaDescription: 'Use this UK tax code calculator to understand what common tax-code letters and numbers may mean for your estimated tax-free allowance.',
+    seoTitle: 'Tax Code Calculator UK | 1257L Explained',
+    metaDescription: 'What does your tax code mean? Decode 1257L, BR, D0, K codes and emergency W1/M1 codes, and check your 2026/27 tax-free Personal Allowance.',
     h1: 'Tax Code Calculator UK',
     primaryKeyword: 'tax code calculator UK',
     secondaryKeywords: [
@@ -301,36 +293,28 @@ export const CALCULATOR_CONTENT_CONFIG: Record<string, CalculatorPageContent> = 
     },
     faqs: [
       {
-        question: 'What does the tax code 1257L mean?',
-        answer: '1257L is the standard tax code for most UK employees with one job and no complex benefits. The numbers (1257) represent the £12,570 tax-free Personal Allowance, and the letter \'L\' means you are entitled to the standard basic allowance.',
+        question: 'What does tax code 1257L mean?',
+        answer: 'Tax code 1257L means you get the standard tax-free Personal Allowance of £12,570 for 2026/27. The number is your allowance with the last digit removed, so multiplying 1257 by ten gives £12,570. The letter L shows the standard allowance applies, with no Marriage Allowance transfer or other adjustment included.',
       },
       {
-        question: 'What does a BR tax code mean?',
-        answer: 'BR stands for Basic Rate. It means all income from that job or pension is taxed at the flat 20% Basic Rate with zero tax-free Personal Allowance. It is commonly applied to second jobs or pensions where your full Personal Allowance is already used elsewhere.',
+        question: 'What does the BR tax code mean?',
+        answer: 'BR means all income from that job or pension is taxed at the 20% basic rate, with no tax-free allowance applied there. It is commonly used for a second job or second pension, because your Personal Allowance is already being used against your main income. If BR is on your only job, contact HMRC.',
+      },
+      {
+        question: 'What is an emergency tax code?',
+        answer: 'An emergency tax code ends in W1, M1 or X, such as 1257L M1, and means tax is worked out on each payday alone instead of across the tax year so far. It often applies when you start a job without a P45. Any overpaid tax is normally corrected once HMRC issues a cumulative code.',
       },
       {
         question: 'What does a K tax code mean?',
-        answer: 'A K code (e.g. K450) indicates that your taxable benefits in kind (such as a company car or health insurance) or untaxed income from previous years exceed your Personal Allowance. The numbers represent an amount added to your taxable income rather than subtracted.',
+        answer: 'A K code means untaxed income or deductions, such as a company car, State Pension or tax owed from an earlier year, are worth more than your Personal Allowance. Instead of giving tax-free pay, the number is added to your taxable income; K475 adds £4,750. Deductions cannot exceed half your pay.',
       },
       {
-        question: 'What do the letters S and C mean in a tax code?',
-        answer: 'The prefix \'S\' (e.g. S1257L) indicates that you are a Scottish resident and your income will be taxed under devolved Scottish Income Tax bands. The prefix \'C\' (e.g. C1257L) denotes a Welsh taxpayer paying Welsh Rates of Income Tax.',
+        question: 'Why has my tax code changed?',
+        answer: 'HMRC changes tax codes when your circumstances change, for example a new job, a second income, taxable benefits, Marriage Allowance, or tax owed from a previous year. A lower number means less tax-free pay and more tax deducted. Check your HMRC Personal Tax Account or coding notice to see exactly what changed.',
       },
       {
-        question: 'What do M and N mean in a tax code?',
-        answer: 'The letter \'M\' means you have received 10% of your partner\'s Personal Allowance (£1,260) through Marriage Allowance. The letter \'N\' means you have transferred £1,260 of your Personal Allowance to your partner.',
-      },
-      {
-        question: 'What does an emergency tax code look like?',
-        answer: 'Emergency tax codes often appear as 1257L W1, 1257L M1, or 1257L X. They mean your tax is calculated only on what you are paid in the current pay period (week or month) without taking account of what you have earned earlier in the tax year.',
-      },
-      {
-        question: 'What does tax code 0T mean?',
-        answer: 'Tax code 0T means you have no Personal Allowance remaining. This happens if your previous employer did not provide a P45, your allowance has been fully used, or your income exceeds £125,140.',
-      },
-      {
-        question: 'How can I change an incorrect tax code?',
-        answer: 'You can view and update your tax code online through your HMRC Personal Tax Account or via the HMRC mobile app. You can also contact HMRC directly or notify your employer\'s payroll department.',
+        question: 'What do S and C at the start of a tax code mean?',
+        answer: 'An S prefix means you pay Scottish Income Tax rates, and a C prefix means you pay Welsh rates, based on where you live rather than where you work. The number still shows your tax-free allowance, so S1257L gives the same £12,570 allowance, just with Scottish bands applied to your earnings.',
       },
     ],
     relatedCalculators: [
