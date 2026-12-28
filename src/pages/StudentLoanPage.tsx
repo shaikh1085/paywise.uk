@@ -18,8 +18,8 @@ export const StudentLoanPage: React.FC = () => {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
       <SEO
-        title="Student Loan Repayment Calculator UK | Plans 1, 2, 4, 5 & Postgraduate"
-        description="Calculate UK student loan repayments across Plan 1, Plan 2, Plan 4 (Scotland), Plan 5, and Postgraduate loans based on your gross income."
+        title="Student Loan Calculator UK 2026/27"
+        description="Work out 2026/27 student loan repayments for Plan 1, 2, 4, 5 and Postgraduate loans: 9% or 6% of income above your plan threshold."
         keywords={[
           'student loan repayment calculator UK',
           'student loan calculator uk',

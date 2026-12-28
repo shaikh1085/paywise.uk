@@ -173,36 +173,28 @@ export const HOME_FAQS: FaqItem[] = [
 
 export const TAKE_HOME_FAQS: FaqItem[] = [
   {
-    question: 'What is the standard UK tax code 1257L?',
-    answer: 'The tax code 1257L signifies that you are entitled to the standard tax-free Personal Allowance of £12,570 per year. The letter L indicates you are entitled to standard tax-free pay with no special emergency or transferred marriage allowances.',
+    question: 'How much is £30,000 a year after tax in the UK?',
+    answer: 'On £30,000 in England, Wales or Northern Ireland in 2026/27, you keep about £25,120 a year, or £2,093 a month, before pension and student loan deductions. That is after £3,486 Income Tax and £1,394 employee National Insurance, assuming the standard £12,570 Personal Allowance and tax code 1257L.',
   },
   {
-    question: 'How does the £100k tax trap work in the UK?',
-    answer: 'For adjusted net income exceeding £100,000, your £12,570 Personal Allowance reduces by £1 for every £2 of income above £100,000, disappearing completely at £125,140. This creates an effective 60% marginal tax rate on earnings between £100k and £125,140 (plus 2% National Insurance).',
+    question: 'How much is £40,000 a year after tax in the UK?',
+    answer: 'On £40,000 in 2026/27, take-home pay is about £32,320 a year, or £2,693 a month, before pension and student loan deductions. Income Tax comes to £5,486 and employee National Insurance to £2,194, using the standard Personal Allowance. Scottish taxpayers pay slightly different Income Tax, so their net pay differs.',
   },
   {
-    question: 'What is the difference between effective tax rate and marginal tax rate?',
-    answer: 'Your effective tax rate is total tax and National Insurance paid divided by total gross salary. Your marginal tax rate is the percentage deducted from the very next £1 you earn (e.g., 20% tax + 8% NI = 28% marginal rate for basic rate taxpayers).',
+    question: 'How is take-home pay calculated in the UK?',
+    answer: 'Take-home pay is your gross salary minus Income Tax, employee National Insurance, pension contributions and any student loan repayments. In 2026/27 the first £12,570 is normally tax-free, then Income Tax is 20% up to £50,270 and 40% above that, while employee National Insurance is 8%, then 2% above £50,270.',
   },
   {
-    question: 'Are bonuses and overtime taxed at a higher rate?',
-    answer: 'No, bonuses and overtime are added to your regular taxable income and taxed according to your cumulative marginal band. If a bonus pushes part of your total annual earnings into the 40% band, only the portion above £50,270 is taxed at 40%.',
+    question: 'What percentage of my salary do I take home?',
+    answer: 'It depends on your salary, because tax is charged in slices rather than at one flat rate. On £30,000 you keep roughly 84% before pension deductions, while on £60,000 you keep about 76%. The calculator above shows your exact percentage once pension, student loan and tax code are included.',
   },
   {
-    question: 'Does employer pension contribution affect my take-home pay?',
-    answer: 'No. Employer pension contributions are paid on top of your gross salary by your employer directly into your pension scheme and do not reduce your take-home pay.',
+    question: 'Why is my take-home pay lower than the calculator estimate?',
+    answer: 'Usually because of extra deductions the estimate did not include, such as pension contributions, a student loan, salary sacrifice schemes, or a tax code that is not 1257L. Benefits like a company car, unpaid leave, or a mid-year pay change also alter PAYE deductions, so compare each payslip line against your inputs.',
   },
   {
-    question: 'How are student loans deducted through PAYE?',
-    answer: 'Student loan deductions are taken directly from your gross income above your plan’s annual threshold at a rate of 9% (or 6% for postgraduate loans). These deductions appear automatically on your monthly payslip.',
-  },
-  {
-    question: 'How does tax relief at source work for personal pensions or SIPPs?',
-    answer: 'When you contribute to a relief-at-source scheme, the pension provider automatically claims basic-rate tax relief (20%) from HMRC. If you pay 40% or 45% tax, you claim the extra relief via your self-assessment tax return or PAYE code adjustment.',
-  },
-  {
-    question: 'Are dividend income and capital gains included in PAYE take-home calculations?',
-    answer: 'No, PAYE salary calculators only process employment earnings subject to PAYE. Dividend income and capital gains are reported separately on an annual Self Assessment tax return.',
+    question: 'Does a pay rise always increase my take-home pay?',
+    answer: 'Almost always, yes, because only the slice of income above each threshold is taxed at the higher rate. Moving from £50,000 to £52,000 does not tax your whole salary at 40%; just the part over £50,270. One exception is losing Child Benefit or allowances around £60,000 and £100,000, which can reduce gains.',
   },
 ];
 
@@ -281,36 +273,28 @@ export const PENSION_FAQS: FaqItem[] = [
 
 export const STUDENT_LOAN_FAQS: FaqItem[] = [
   {
-    question: 'When do UK student loan repayments get written off?',
-    answer: 'Plan 1 loans are written off at age 65 (or after 25 years depending on start year). Plan 2 loans are written off 30 years after you become eligible to repay. Plan 5 loans are written off after 40 years. Postgraduate loans are written off after 30 years.',
+    question: 'How much student loan do I repay on £35,000?',
+    answer: 'On £35,000 in 2026/27, a Plan 2 borrower repays about £505 a year, roughly £42 a month, because repayments are 9% of income above the £29,385 threshold. A Plan 5 borrower on the same salary repays £900 a year, since the Plan 5 threshold is lower at £25,000.',
   },
   {
-    question: 'Does paying off student loans early make financial sense?',
-    answer: 'For many Plan 2 and Plan 5 graduates, early voluntary repayments are not financially optimal because unpaid balances are written off after 30 or 40 years, and repayments act like an income contingent graduate tax rather than standard commercial debt.',
+    question: 'What are the student loan repayment thresholds for 2026/27?',
+    answer: 'For 2026/27 the thresholds are £26,900 for Plan 1, £29,385 for Plan 2, £33,795 for Plan 4, £25,000 for Plan 5, and £21,000 for a Postgraduate Loan. You repay 9% of earnings above your threshold on undergraduate plans, and 6% above the threshold on a Postgraduate Loan.',
   },
   {
-    question: 'Can you have both an undergraduate and postgraduate loan?',
-    answer: 'Yes. If you have both, deductions are calculated concurrently: 9% on income above your undergraduate threshold, plus 6% on income above £21,000 for your postgraduate loan (a combined 15% deduction on earnings above both thresholds).',
+    question: 'Which student loan plan am I on?',
+    answer: 'Your plan depends on where you lived and when your course started. Plan 1 is mainly pre-2012 England and Wales plus Northern Ireland, Plan 2 covers England from 2012 to 2023, Plan 4 is Scotland, and Plan 5 covers England from August 2023. Your student finance account confirms your plan.',
   },
   {
-    question: 'Is student loan repayment calculated on gross or net pay?',
-    answer: 'Student loan repayments are calculated on your gross earnings before Income Tax and National Insurance, but after salary sacrifice deductions.',
+    question: 'Do student loan repayments affect my credit score?',
+    answer: 'No, UK student loans do not appear on your credit report and do not affect your credit score. Mortgage lenders may still ask about repayments when assessing affordability, because the monthly deduction reduces your disposable income. Missed repayments through PAYE are not recorded like missed payments on commercial loans or credit cards.',
   },
   {
-    question: 'Do student loan repayments show on your credit score?',
-    answer: 'No. UK student loans administered by the Student Loans Company (SLC) do not appear on your credit report and do not affect your credit score, although mortgage lenders review mandatory monthly repayments when assessing affordability.',
+    question: 'What happens if my salary drops below the threshold?',
+    answer: 'Repayments stop automatically in any pay period where your earnings fall below your plan threshold, because deductions are worked out per payday through PAYE. There is nothing to claim back or rearrange with the Student Loans Company. If your pay rises above the threshold again, deductions simply restart in that pay period.',
   },
   {
-    question: 'What happens if my earnings drop below the repayment threshold?',
-    answer: 'If your gross earnings drop below your plan’s statutory threshold in any given pay period, student loan deductions automatically stop until your earnings rise above the threshold again.',
-  },
-  {
-    question: 'How much student loan will I pay, and how is student loan repayment calculated?',
-    answer: 'Repayments are 9% of gross earnings above your plan\'s threshold for undergraduate loans (Plan 1 £26,900, Plan 2 £29,385, Plan 4 £33,795, Plan 5 £25,000) and 6% above £21,000 for postgraduate loans, deducted through PAYE. For example, a Plan 2 graduate earning £35,000 pays 9% of £5,615, which is £505.35 a year, about £42.11 a month. If you have both an undergraduate and a postgraduate loan, both deductions run at the same time. Enter your salary and plan above for an exact figure.',
-  },
-  {
-    question: 'Which student loan should I pay off first?',
-    answer: 'Unlike credit cards, you do not choose the order through PAYE: if you have more than one plan, each deduction is taken at the same time on earnings above its own threshold. Voluntary overpayments are a separate decision and are not usually the best use of money for Plan 2 and Plan 5 loans, because unpaid balances are written off after 30 or 40 years and repayments stop if earnings fall below the threshold. This calculator shows your mandatory monthly repayment for each plan; it does not rank loans for voluntary overpayment, so take regulated advice before paying extra.',
+    question: 'Can I repay my student loan early?',
+    answer: 'Yes, you can make voluntary extra repayments at any time, but it is not always worthwhile. Many borrowers never clear the balance before it is written off after 25, 30 or 40 years depending on plan, so extra payments may not save money. Compare expected repayments against the write-off date first.',
   },
 ];
 
