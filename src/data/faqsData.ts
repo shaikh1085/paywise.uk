@@ -590,28 +590,28 @@ export const GUIDE_INCOME_TAX_FAQS: FaqItem[] = [
 
 export const SELF_EMPLOYED_FAQS: FaqItem[] = [
   {
-    question: 'How much tax do I pay as self-employed in the UK?',
-    answer: 'Self-employed sole traders pay Income Tax and National Insurance on their net business profits (gross income minus allowable expenses). The first £12,570 of profit is tax-free under the UK Personal Allowance. Profits between £12,570 and £50,270 are taxed at 20% Income Tax plus 6% Class 4 National Insurance (26% total). Profits above £50,270 are taxed at 40% Income Tax plus 2% Class 4 NI (42% total), and profits over £125,140 incur 45% Income Tax plus 2% NI (47% total). In Scotland, devolved tax bands (19% to 48%) apply to Income Tax.',
+    question: 'How much tax do self-employed people pay in the UK?',
+    answer: 'You pay Income Tax and Class 4 National Insurance on profit, meaning income minus allowable expenses. The first £12,570 is tax-free in 2026/27. Profit from £12,570 to £50,270 faces 20% Income Tax plus 6% Class 4, a combined 26% on that slice.',
   },
   {
-    question: 'What is Class 2 National Insurance?',
-    answer: 'Class 2 National Insurance is a flat-rate contribution that historically qualified self-employed workers for state benefits including the State Pension. From 6 April 2024, self-employed individuals with profits at or above the Small Profits Threshold (£7,105 per year in 2026/27) have Class 2 treated as paid, so they receive National Insurance credits at zero cost (£0 charge). If your net profit is below £7,105, you do not have to pay anything, but you can choose to make voluntary Class 2 contributions (£3.65 per week / £189.80 per year in 2026/27) to protect your State Pension record.',
+    question: 'How much tax on £30,000 self-employed profit?',
+    answer: 'On £30,000 profit in 2026/27, Income Tax is £3,486 and Class 4 National Insurance is £1,046, a total bill of about £4,532 before payments on account. That assumes the standard £12,570 Personal Allowance, no other income, and England, Wales or Northern Ireland tax rates.',
   },
   {
     question: 'What is Class 4 National Insurance?',
-    answer: 'Class 4 National Insurance is a profit-related tax paid by self-employed sole traders through Self Assessment. For the current tax year, you pay 6% on annual taxable profits between the Lower Profits Limit (£12,570) and the Upper Profits Limit (£50,270), and 2% on any profits above £50,270. Class 4 NI is calculated on your net profit after allowable expenses and capital allowances.',
+    answer: 'Class 4 is the main National Insurance self-employed people pay, charged on profit through Self Assessment. In 2026/27 it is 6% on profits between £12,570 and £50,270, then 2% above £50,270. There is no Class 4 to pay on profits of £12,570 or less.',
   },
   {
-    question: 'Do I need to pay Payments on Account?',
-    answer: 'Yes, if your self-employed tax and Class 4 National Insurance bill is more than £1,000 for the tax year (and less than 80% of your total tax was collected at source via PAYE), HMRC requires you to make two advance "Payments on Account". Each payment is 50% of your previous year\'s tax bill. The first payment on account is due on 31 January (alongside the balancing payment for the prior year), and the second payment on account is due on 31 July.',
+    question: 'Do I still pay Class 2 National Insurance?',
+    answer: 'Class 2 is no longer compulsory. If your profit is at least £7,105 in 2026/27, Class 2 is treated as paid, protecting your State Pension record at no cost. Below that you can pay voluntarily at £3.65 a week, £189.80 for a full year.',
   },
   {
-    question: "What's the difference between sole trader and self-employed tax?",
-    answer: '"Self-employed" is an umbrella employment status describing anyone who works for themselves rather than an employer. A "sole trader" is the simplest legal business structure for a self-employed individual. Sole traders report earnings and pay Income Tax and Class 2/4 National Insurance via an annual HMRC Self Assessment tax return, whereas limited company directors pay Corporation Tax on company profits and Income Tax on salary and dividends.',
+    question: 'What expenses can I claim as a sole trader?',
+    answer: 'You can deduct costs incurred wholly and exclusively for your business, such as software, phone bills, travel, insurance, marketing and accountancy fees. Alternatively, claim the £1,000 trading allowance instead of listing expenses. You cannot claim both, so choose whichever gives the lower taxable profit.',
   },
   {
-    question: 'What allowable business expenses can I deduct as a sole trader?',
-    answer: 'You can deduct any expenses incurred "wholly and exclusively" for business purposes. Common allowable deductions include office supplies, software subscriptions, mobile phone bills (business proportion), travel and fuel for client visits (or 45p/mile simplified mileage rate), professional indemnity insurance, marketing and website costs, accountancy fees, and a flat-rate or apportioned home office allowance. Alternatively, if your expenses are under £1,000, you can claim the £1,000 statutory Trading Allowance instead of detailing individual receipts.',
+    question: 'When do I pay my self-employed tax bill?',
+    answer: 'Your balancing payment is due by 31 January after the tax year ends, so 2026/27 tax is due by 31 January 2028. If your bill exceeds £1,000, payments on account towards next year are also due on 31 January and 31 July. Late payment attracts interest.',
   },
 ];
 
@@ -671,55 +671,55 @@ export const BONUS_TAX_FAQS: FaqItem[] = [
 
 export const REDUNDANCY_FAQS: FaqItem[] = [
   {
-    question: 'How is UK statutory redundancy pay calculated?',
-    answer: 'Statutory redundancy pay in the UK is calculated using three variables: your age, full completed years of service (capped at 20 years), and your weekly pay (capped at £751 per week from 6 April 2026; £719 in 2025/26, £700 in 2024/25). You receive: 0.5 week\'s pay for each full year of service under age 22; 1.0 week\'s pay for each full year aged 22 to 40; and 1.5 weeks\' pay for each full year aged 41 and older.',
+    question: 'How much redundancy pay will I get in the UK?',
+    answer: 'It depends on your age, full years of service and weekly pay. You get half a week’s pay per year under 22, one week per year aged 22 to 40, and 1.5 weeks per year from 41. Weekly pay is capped at £751 from 6 April 2026.',
   },
   {
-    question: 'Is redundancy pay tax-free in the UK?',
-    answer: 'Yes, the first £30,000 of redundancy pay (combined statutory plus contractual/enhanced redundancy) is 100% exempt from UK Income Tax and Employee National Insurance. Any redundancy payout exceeding £30,000 is subject to Income Tax at your normal marginal rate (20%, 40%, or 45%).',
+    question: 'How many years do you need for redundancy pay?',
+    answer: 'You need at least two full years of continuous service as an employee to qualify for statutory redundancy pay. Part years do not count, and only your most recent 20 years are used. With under two years there is no statutory right, although your contract may still pay something.',
   },
   {
-    question: 'How much redundancy pay am I entitled to?',
-    answer: 'To qualify for statutory redundancy pay, you must be an employee with at least 2 continuous years of service with your employer. The statutory minimum is capped at 20 years of service and £751 per week from 6 April 2026, giving a statutory maximum of £22,530. However, if your contract of employment includes enhanced redundancy terms, your employer may pay significantly more.',
+    question: 'What is the maximum statutory redundancy pay?',
+    answer: 'The maximum is £22,530 for redundancies on or after 6 April 2026. That is 20 years of service all at 1.5 weeks per year, giving 30 weeks, multiplied by the £751 weekly pay cap. Most people receive less because their weekly pay or service is below the caps.',
   },
   {
-    question: 'Is redundancy pay subject to National Insurance?',
-    answer: 'No. Genuine statutory and contractual redundancy payments are completely exempt from employee Class 1 National Insurance contributions, even on amounts that exceed the £30,000 tax-free limit. However, employers must pay Class 1A employer National Insurance (15.0% from April 2025; 13.8% prior) on any termination package amount above £30,000.',
+    question: 'Is redundancy pay taxed in the UK?',
+    answer: 'The first £30,000 of redundancy pay is tax-free, covering statutory and enhanced redundancy together. Anything above £30,000 is taxed as income at your marginal rate. Notice pay and holiday pay are different: they are taxed in full from the first pound, like normal salary, through PAYE.',
   },
   {
-    question: 'What\'s the difference between statutory and enhanced redundancy pay?',
-    answer: 'Statutory redundancy pay is the legal minimum compensation an employer must pay to qualifying employees with 2+ years of service under UK employment law. Enhanced (or contractual) redundancy pay is additional money provided voluntarily or contractually by an employer above the statutory formula—for instance, using your full uncapped salary, multiplying weeks by 2x, or offering a discretionary ex-gratia settlement.',
+    question: 'Do you pay National Insurance on redundancy pay?',
+    answer: 'No, you do not pay employee National Insurance on genuine redundancy pay, even on amounts above the £30,000 tax-free limit. Your employer pays Class 1A National Insurance on the part above £30,000 instead. Notice pay and accrued holiday pay still attract National Insurance like ordinary earnings.',
   },
   {
-    question: 'How is tax calculated on redundancy pay over £30,000?',
-    answer: 'Any portion of your redundancy payment above £30,000 is added to your other taxable earnings in that tax year and taxed under PAYE at your top marginal Income Tax rate (20% Basic, 40% Higher, or 45% Additional Rate; or Scottish rates if resident in Scotland). Other contractual elements like Pay in Lieu of Notice (PILON) and accrued untaken holiday pay are treated as standard salary and taxed fully from £0.',
+    question: 'How is a week’s pay worked out for redundancy?',
+    answer: 'A week’s pay is your average gross weekly earnings over the 12 weeks before your redundancy notice, capped at £751 from 6 April 2026. For example, ten years aged 22 to 40 at £500 a week gives ten weeks, so statutory redundancy pay would be £5,000.',
   },
 ];
 
 export const COUNCIL_TAX_FAQS: FaqItem[] = [
   {
-    question: 'How is council tax band worked out?',
-    answer: 'In England and Scotland, council tax bands (A to H) are based on what the open-market capital value of the property would have been on 1 April 1991. In Wales, properties were revalued in 2003 (bands A to I). Even newly built homes are assigned a band based on their estimated 1991 (or 2003) equivalent value by the Valuation Office Agency (VOA) or Scottish Assessors.',
+    question: 'How much is council tax in 2026/27?',
+    answer: 'It depends on your council and property band. The average Band D bill in England is £2,392 in 2026/27, with Scotland averaging £1,653 and Wales £2,283. Your actual bill includes local precepts for police, fire and parish services, so check your council tax bill.',
   },
   {
-    question: 'What is the single person discount?',
-    answer: 'If you live alone as the sole adult (aged 18 or over) in a property, you are legally entitled to a 25% Single Person Discount off your total council tax bill, regardless of your income or council tax band. Certain individuals are also "disregarded" (not counted as adults), including full-time students, live-in carers, and individuals with severe mental impairments.',
+    question: 'How does the single person discount work?',
+    answer: 'If you are the only adult counted in your home, you get 25% off your council tax bill, whatever your income or band. On an average English Band D bill of £2,392 that saves £598 a year, leaving £1,794 to pay before any other reductions.',
   },
   {
-    question: 'Why does council tax vary between councils?',
-    answer: 'Each local authority (billing authority) sets its own annual budget to fund local public services such as social care, bin collections, road maintenance, and libraries. In addition, bills include statutory "precepts" for police and crime commissioners, fire and rescue services, county councils, and parish councils, causing substantial variation in Band D rates across different regions.',
+    question: 'Do students pay council tax?',
+    answer: 'Full-time students do not count as adults for council tax. A home where everyone is a full-time student is exempt and pays nothing. If one working adult lives with students, only that adult counts, so the household gets the 25% single person discount instead.',
   },
   {
-    question: 'How do I find my council tax band?',
-    answer: 'You can check your official property council tax band for free online via the GOV.UK Council Tax Valuation service for England and Wales (gov.uk/council-tax-bands) or the Scottish Assessors Association (saa.gov.uk) for properties in Scotland by simply entering your postcode and street address.',
+    question: 'How is my council tax band decided?',
+    answer: 'In England and Scotland, bands A to H are based on what your home would have sold for on 1 April 1991, not its value today. Wales uses 1 April 2003 values with bands A to I. New homes get an estimated equivalent band.',
   },
   {
-    question: 'Is council tax paid monthly or annually?',
-    answer: 'By default, local authorities in the UK issue an annual bill split into 10 equal monthly installments from April through January, with two payment-free months in February and March. However, you have a statutory legal right to request your council spread your payments across all 12 calendar months to lower your monthly outflow.',
+    question: 'How much council tax is Band A?',
+    answer: 'Band A pays six ninths, about 66.7%, of the Band D charge in England and Wales. On the 2026/27 England average Band D bill of £2,392, Band A works out at about £1,595 a year. Band H pays double Band D, about £4,784 on that average.',
   },
   {
-    question: 'How does the band ratio formula work relative to Band D?',
-    answer: 'Band D is the national benchmark (ratio 9/9 or 100%). Other bands in England & Wales pay fixed statutory proportions of Band D: Band A is 6/9 (66.7%), Band B is 7/9 (77.8%), Band C is 8/9 (88.9%), Band E is 11/9 (122.2%), Band F is 13/9 (144.4%), Band G is 15/9 (166.7%), and Band H is 18/9 (200.0%). Scotland applies a slightly higher weighting to bands E through H.',
+    question: 'Can I pay council tax over 12 months?',
+    answer: 'Yes, you can ask your council to spread payments over 12 monthly instalments instead of the usual 10 from April to January. This lowers each monthly payment, although the yearly total stays the same. Contact your council to arrange it, ideally before the new bill year starts.',
   },
 ];
 
@@ -884,71 +884,55 @@ export const NMW_FAQS: FaqItem[] = [
 
 export const MATERNITY_FAQS: FaqItem[] = [
   {
-    question: 'How much is Statutory Maternity Pay (SMP) in 2026/27?',
-    answer: 'For 2026/27, Statutory Maternity Pay is paid at two rates: for the first 6 weeks, you receive 90% of your average weekly earnings (AWE) with no upper cap. For the remaining 33 weeks, you receive the lower of £194.32 per week or 90% of your AWE. SMP is paid for up to 39 weeks in total. The remaining 13 weeks of maternity leave are unpaid.',
+    question: 'How much is Statutory Maternity Pay in 2026/27?',
+    answer: 'Statutory Maternity Pay pays 90% of your average weekly earnings for the first six weeks, with no upper limit. For the next 33 weeks you get £194.32 a week or 90% of earnings, whichever is lower. That is up to 39 weeks of pay in total.',
   },
   {
-    question: 'Who is eligible for Statutory Maternity Pay?',
-    answer: 'To qualify for SMP you must be an employee (not self-employed), have worked for your employer continuously for at least 26 weeks into the 15th week before your baby is due, and earn on average at least £129 per week (2026/27 lower earnings limit) before tax. You must also still be employed by your employer in the 15th week before the baby is due.',
+    question: 'How long is maternity pay paid for?',
+    answer: 'Maternity pay is paid for up to 39 weeks, while maternity leave itself can last 52 weeks. The final 13 weeks of leave are usually unpaid unless your employer offers enhanced maternity pay. For example, earning £600 a week gives £540 a week for six weeks, then £194.32.',
   },
   {
-    question: 'How is average weekly earnings (AWE) calculated for SMP?',
-    answer: 'Your average weekly earnings for SMP are calculated by averaging your gross pay over the 8 weeks (or 2 months if paid monthly) before the end of the 15th week before your due date — this period is called the qualifying period. Include all earnings subject to National Insurance, including overtime and bonuses paid in that period.',
+    question: 'Who qualifies for Statutory Maternity Pay?',
+    answer: 'You qualify if you are an employee who has worked for your employer for at least 26 weeks by the 15th week before your due date, and you meet the average earnings condition. If you do not qualify, you may get Maternity Allowance from the government instead.',
   },
   {
-    question: 'How much is Statutory Paternity Pay (SPP) in 2026/27?',
-    answer: 'Statutory Paternity Pay for 2026/27 is £194.32 per week or 90% of your average weekly earnings — whichever is lower. SPP is paid for up to 2 weeks. To qualify, you must be the biological father, the mother\'s partner, or an adopter; earn at least £129/week on average; and have worked continuously for your employer for 26 weeks by the 15th week before the due date.',
+    question: 'What if I am self-employed and pregnant?',
+    answer: 'Self-employed people cannot get Statutory Maternity Pay, but may claim Maternity Allowance instead. It pays up to £194.32 a week, or 90% of average weekly earnings if lower, for up to 39 weeks in 2026/27. You claim it from the DWP using form MA1.',
   },
   {
-    question: 'What is enhanced maternity pay?',
-    answer: 'Enhanced maternity pay is anything your employer pays above the statutory minimum. Some employers offer full pay for a number of weeks, half pay, or a flat payment on top of SMP. Enhanced pay is entirely at the employer\'s discretion — it is not a legal requirement. Check your employment contract or staff handbook to see whether you are entitled to enhanced maternity pay and for how many weeks.',
+    question: 'Is maternity pay taxed?',
+    answer: 'Yes, Statutory Maternity Pay is taxed like normal pay, with Income Tax and National Insurance deducted through payroll. Because the weekly amounts are low after week six, many people pay little or no tax on it, depending on their tax code and other income that year.',
   },
   {
-    question: 'What is Shared Parental Leave (SPL) and Shared Parental Pay (ShPP)?',
-    answer: 'Shared Parental Leave allows eligible parents to share up to 50 weeks of leave and up to 37 weeks of Statutory Shared Parental Pay between them, in the year after their baby is born or adopted. ShPP is paid at the same rate as SMP flat rate — £194.32 per week (2026/27) or 90% of AWE, whichever is lower. Both parents must meet eligibility requirements and give notice to their employers.',
-  },
-  {
-    question: 'Is Statutory Maternity Pay taxable?',
-    answer: 'Yes. Statutory Maternity Pay, Paternity Pay, Adoption Pay, and Shared Parental Pay are all subject to Income Tax and National Insurance contributions in the same way as regular salary. However, because the amounts are relatively low, many people will not pay Income Tax on their SMP if it falls below the personal allowance of £12,570 for the tax year.',
-  },
-  {
-    question: 'What if I am self-employed or do not qualify for SMP?',
-    answer: 'If you are self-employed or do not qualify for Statutory Maternity Pay, you may be eligible for Maternity Allowance instead. Maternity Allowance is paid by the government (not your employer) at up to £194.32 per week (2026/27) for up to 39 weeks, and is available to self-employed people and those who do not meet the SMP employment criteria. You apply for Maternity Allowance through the DWP using form MA1.',
+    question: 'How much is Statutory Paternity Pay?',
+    answer: 'Statutory Paternity Pay is £194.32 a week or 90% of average weekly earnings, whichever is lower, for up to two weeks in 2026/27. Shared Parental Pay uses the same weekly rate. Your employer may pay more under an enhanced family leave policy, so check your contract.',
   },
 ];
 
 export const CHILD_BENEFIT_FAQS: FaqItem[] = [
   {
-    question: 'How much is Child Benefit in the UK for 2026/27?',
-    answer: 'For 2026/27, Child Benefit is £27.05 per week for the eldest or only child, and £17.90 per week for each additional child. This is paid every 4 weeks directly into a bank account. The rates are usually increased every April in line with inflation.',
+    question: 'How much is Child Benefit in 2026/27?',
+    answer: 'Child Benefit is £27.05 a week for an eldest or only child and £17.90 a week for each additional child in 2026/27. Over 52 weeks that is £1,406.60 for one child and £2,337.40 for two children, usually paid every four weeks into your bank account.',
   },
   {
-    question: 'What is the High Income Child Benefit Charge (HICBC)?',
-    answer: 'The High Income Child Benefit Charge (HICBC) is a tax charge that claws back some or all of your Child Benefit if you or your partner earns more than £60,000 per year (adjusted net income). The charge is 1% of the Child Benefit for every £200 earned above £60,000. Once income reaches £80,000, the full Child Benefit amount is charged back. You pay the charge through Self Assessment.',
+    question: 'When do you have to pay Child Benefit back?',
+    answer: 'You start paying it back when you or your partner has adjusted net income over £60,000, through the High Income Child Benefit Charge. The charge is 1% of Child Benefit for every £200 over £60,000, so at £70,000 half is repaid and at £80,000 all of it.',
   },
   {
-    question: 'What changed with HICBC in April 2024?',
-    answer: 'From 6 April 2024, the HICBC threshold was raised significantly. The charge previously started at £50,000 and the full clawback applied at £60,000. From April 2024 onwards, the charge starts at £60,000 and the full clawback applies at £80,000. This means many families who previously faced a 100% clawback now keep a proportion of their Child Benefit.',
+    question: 'Who pays the High Income Child Benefit Charge?',
+    answer: 'The partner with the higher adjusted net income pays the charge, even if the other partner receives the Child Benefit payments. It is based on individual income, not household income. The charge is declared through Self Assessment, so the higher earner may need to register.',
   },
   {
-    question: 'Should I still claim Child Benefit if I earn over £80,000?',
-    answer: 'Yes — in most cases you should still claim Child Benefit even if your income is above £80,000, but you can then choose to opt out of receiving the payments. Claiming (even without receiving payments) protects your entitlement to National Insurance credits, which count towards your State Pension. This is especially important if one parent is not working. You can opt out of receiving payments via the HMRC Child Benefit portal.',
+    question: 'Should I claim Child Benefit if I earn over £80,000?',
+    answer: 'Yes, usually claim it and opt out of the payments. Claiming protects National Insurance credits towards your State Pension, which matters if one parent is not working. Above £80,000 the charge repays all the money anyway, so taking payments only creates a tax bill to settle.',
   },
   {
-    question: 'What counts as adjusted net income for HICBC purposes?',
-    answer: 'Adjusted net income is your total taxable income minus certain deductions including Gift Aid donations (grossed up) and pension contributions made under net pay or salary sacrifice. It is not the same as your gross salary. Making pension contributions or Gift Aid donations can reduce your adjusted net income below the £60,000 threshold and eliminate or reduce the HICBC.',
-  },
-  {
-    question: 'How can I reduce or avoid the High Income Child Benefit Charge?',
-    answer: 'You can reduce the HICBC by lowering your adjusted net income below £60,000. Effective strategies include increasing pension contributions (which reduce your adjusted net income pound for pound), making Gift Aid donations, and salary sacrifice arrangements. If your income is close to the £60,000 threshold, even a small increase in pension contributions can bring you below it and restore your full Child Benefit entitlement.',
+    question: 'How can I reduce the Child Benefit charge?',
+    answer: 'Lower your adjusted net income, for example with pension contributions or Gift Aid donations. Every £200 removed between £60,000 and £80,000 cuts the charge by 1% of your Child Benefit. Getting below £60,000 removes the charge completely, so contributions near the threshold are especially effective.',
   },
   {
     question: 'Is Child Benefit taxable income?',
-    answer: 'No. Child Benefit itself is not taxable income and does not need to be declared on a tax return. However, the High Income Child Benefit Charge — which is a separate tax charge — must be declared and paid via Self Assessment if you or your partner has an adjusted net income over £60,000 and receives Child Benefit. You must register for Self Assessment by 5 October after the end of the tax year.',
-  },
-  {
-    question: 'Who decides which partner pays the HICBC?',
-    answer: 'The HICBC is paid by whichever partner in the household has the higher adjusted net income, not necessarily the partner who receives the Child Benefit payments. If both partners earn over £60,000, the one with the higher income pays the charge. You must declare the HICBC in your own Self Assessment tax return.',
+    answer: 'No, Child Benefit itself is not taxable and is not declared as income. Only the High Income Child Benefit Charge is a tax charge, payable through Self Assessment when adjusted net income exceeds £60,000. If neither partner earns over £60,000, there is nothing extra to declare.',
   },
 ];
 
