@@ -17,8 +17,8 @@ export const MaternityPayPage: React.FC = () => {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
       <SEO
-        title="Maternity Pay Calculator UK 2026/27 | SMP"
-        description="Calculate Statutory Maternity Pay for 2026/27: 90% of earnings for 6 weeks, then £194.32 a week, with a weekly breakdown."
+        title="Maternity Pay Calculator UK 2026/27 | SMP, SPP & Shared Parental Pay"
+        description="Calculate UK Statutory Maternity Pay (SMP), Paternity Pay and Shared Parental Pay for 2026/27, with a week-by-week breakdown."
         keywords={[
           'maternity pay calculator uk',
           'statutory maternity pay calculator 2025',

@@ -17,8 +17,8 @@ export const CouncilTaxCalculatorPage: React.FC = () => {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
       <SEO
-        title="Council Tax Calculator UK 2026/27"
-        description="Estimate annual and monthly council tax by band and region for 2026/27, including the 25% single person discount."
+        title="Council Tax Calculator UK | Estimate Your Band A–H Council Tax"
+        description="Estimate your annual and monthly UK council tax by band (A–H), region, and household size, including the single person discount."
         keywords={[
           'council tax calculator',
           'council tax calculator uk',
@@ -34,7 +34,7 @@ export const CouncilTaxCalculatorPage: React.FC = () => {
         canonicalPath="/council-tax-calculator"
         isCalculator={true}
         calculatorName="Council Tax Calculator UK"
-        calculatorDescription="Estimate annual and monthly council tax by band and region for 2026/27, including the 25% single person discount."
+        calculatorDescription="Estimate your annual and monthly UK council tax by band (A–H), region, and household size, including the single person discount."
         faqs={COUNCIL_TAX_FAQS}
         breadcrumbs={breadcrumbs}
       />
