@@ -18,8 +18,8 @@ export const SelfEmployedTaxPage: React.FC = () => {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
       <SEO
-        title="Self-Employed Tax Calculator UK | Income Tax, Class 2 & Class 4 NI"
-        description="Calculate Income Tax, Class 2 and Class 4 National Insurance on your UK self-employed profits. Free sole trader tax calculator updated for the current tax year."
+        title="Self-Employed Tax Calculator UK 2026/27"
+        description="Calculate Income Tax and Class 4 National Insurance on self-employed profit for 2026/27. Free sole trader tax calculator."
         keywords={[
           'self employed tax calculator',
           'sole trader tax calculator uk',
