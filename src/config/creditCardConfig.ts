@@ -19,7 +19,7 @@ export const UK_CREDIT_CARD_APR_PROFILES: CreditCardAprProfile[] = [
     id: 'typical_representative',
     name: 'Typical UK Representative APR (24.9%)', // VERIFY AGAINST OFFICIAL UK SOURCES BEFORE PRODUCTION
     apr: 24.9, // VERIFY AGAINST OFFICIAL UK SOURCES BEFORE PRODUCTION
-    description: 'Average representative APR for standard UK credit cards in 2025/2026',
+    description: 'A common representative APR for standard UK credit cards (check your own card agreement)',
   },
   {
     id: 'prime_low_rate',

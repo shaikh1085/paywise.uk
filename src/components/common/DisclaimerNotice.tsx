@@ -28,7 +28,7 @@ export const DisclaimerNotice: React.FC<DisclaimerNoticeProps> = ({ compact = fa
             Important Information & Professional Disclaimer
           </p>
           <p className="leading-relaxed text-xs text-[#262626] dark:text-[#D4D4D4]">
-            PayWise UK provides estimates based on standard UK tax legislation and thresholds. Individual payroll deductions may differ due to cumulative PAYE tax codes, benefits in kind (P11D), salary sacrifice schemes, student loan plans, or special regional tax rules. Always verify critical figures with HM Revenue & Customs (HMRC), your employer’s payroll team, or a qualified financial adviser.
+            PayWise UK provides estimates based on standard UK tax legislation and thresholds. Individual payroll deductions may differ due to cumulative PAYE tax codes, benefits in kind (P11D), salary sacrifice schemes, student loan plans, or special regional tax rules. This calculator is for guidance only and is not financial advice. Always verify critical figures with HM Revenue & Customs (HMRC), your employer’s payroll team, or a qualified financial adviser.
           </p>
         </div>
       </div>

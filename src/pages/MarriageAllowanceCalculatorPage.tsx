@@ -109,7 +109,7 @@ export const MarriageAllowanceCalculatorPage: React.FC = () => {
             Backdating Your Marriage Allowance Claim
           </h2>
           <p className="text-xs sm:text-sm text-[#262626] dark:text-[#D4D4D4] leading-relaxed">
-            If you were eligible for Marriage Allowance in previous tax years but did not apply, you can backdate your claim by up to <strong>4 tax years</strong>. For claims made in the 2025/26 tax year, you can claim for 2021/22, 2022/23, 2023/24, and 2024/25. A successful backdated claim can result in a lump-sum tax rebate of up to <strong>£1,250 or more</strong> directly from HMRC via bank transfer or cheque.
+            If you were eligible for Marriage Allowance in previous tax years but did not apply, you can backdate your claim to <strong>6 April 2022</strong> (the 2022/23 tax year onwards). The saving is up to <strong>£252 per tax year</strong>, so a successful backdated claim can result in a lump-sum tax rebate from HMRC via bank transfer or cheque.
           </p>
         </div>
 

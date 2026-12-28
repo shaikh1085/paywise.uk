@@ -18,8 +18,8 @@ export const SickPayCalculatorPage: React.FC = () => {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
       <SEO
-        title="Statutory Sick Pay Calculator UK | SSP Rate & Waiting Days"
-        description="Calculate your UK Statutory Sick Pay (SSP), including eligibility, unpaid waiting days, and how much sick pay you're owed for time off work due to illness."
+        title="Statutory Sick Pay Calculator UK 2026/27 | SSP Rate £123.25"
+        description="Calculate your UK Statutory Sick Pay (SSP) for 2026/27: paid from day 1 at the lower of £123.25 per week or 80% of average weekly earnings, for up to 28 weeks."
         keywords={[
           'statutory sick pay calculator',
           'ssp calculator uk',
@@ -35,7 +35,7 @@ export const SickPayCalculatorPage: React.FC = () => {
         canonicalPath="/statutory-sick-pay-calculator"
         isCalculator={true}
         calculatorName="Statutory Sick Pay (SSP) Calculator UK"
-        calculatorDescription="Calculate your UK Statutory Sick Pay (SSP), including eligibility, unpaid waiting days, and how much sick pay you're owed for time off work due to illness."
+        calculatorDescription="Calculate your UK Statutory Sick Pay (SSP) for 2026/27: paid from day 1 at the lower of £123.25 per week or 80% of average weekly earnings, for up to 28 weeks."
         faqs={SICK_PAY_FAQS}
         breadcrumbs={breadcrumbs}
       />
@@ -51,7 +51,7 @@ export const SickPayCalculatorPage: React.FC = () => {
           Statutory Sick Pay Calculator UK
         </h1>
         <p className="text-xs sm:text-sm text-[#262626] dark:text-[#D4D4D4] leading-relaxed">
-          Calculate your statutory sick pay entitlement, check whether you meet the Lower Earnings Limit, and calculate the deduction for unpaid waiting days when off work sick.
+          Calculate your statutory sick pay entitlement for 2026/27 — SSP is now paid from your first qualifying day, with no waiting days and no Lower Earnings Limit.
         </p>
       </div>
 
@@ -63,7 +63,7 @@ export const SickPayCalculatorPage: React.FC = () => {
             How Statutory Sick Pay (SSP) Works
           </h2>
           <p className="text-xs sm:text-sm text-[#262626] dark:text-[#D4D4D4] leading-relaxed">
-            Statutory Sick Pay (SSP) is the legal minimum amount employers in the UK must pay to qualifying employees who cannot work due to sickness. For the 2026/27 tax year, the statutory rate is £123.25 per week. SSP is paid in the same way as your normal wages through PAYE, meaning Income Tax and National Insurance will be deducted.
+            Statutory Sick Pay (SSP) is the legal minimum amount employers in the UK must pay to qualifying employees who cannot work due to sickness. For the 2026/27 tax year, SSP is paid at the lower of £123.25 per week or 80% of your average weekly earnings. SSP is paid in the same way as your normal wages through PAYE, meaning Income Tax and National Insurance will be deducted.
           </p>
         </div>
 
@@ -92,13 +92,13 @@ export const SickPayCalculatorPage: React.FC = () => {
 
         <div>
           <h2 className="text-lg sm:text-xl font-bold text-[#111111] dark:text-[#F5F5F5] mb-2">
-            Waiting Days: Why the First 3 Sick Days Are Usually Unpaid
+            No More Waiting Days From 6 April 2026
           </h2>
           <p className="text-xs sm:text-sm text-[#262626] dark:text-[#D4D4D4] leading-relaxed">
-            By statutory UK law, you do not receive SSP for the first 3 qualifying days you miss from work. These are called &ldquo;waiting days&rdquo;. You only begin receiving SSP from the 4th qualifying day off work.
+            Before 6 April 2026, the first 3 qualifying days of sickness were unpaid &ldquo;waiting days&rdquo; and you also had to earn at least the Lower Earnings Limit to qualify. Both rules were removed by the Employment Rights Act 2025: SSP is now paid from your first qualifying day, at the lower of £123.25 per week or 80% of your average weekly earnings, for up to 28 weeks.
           </p>
           <div className="mt-3 p-4 rounded-xl bg-[#FAFAFA] dark:bg-[#151515] border border-[#E5E5E5] dark:border-[#2A2A2A] text-xs text-[#262626] dark:text-[#D4D4D4] leading-relaxed">
-            <strong className="text-[#111111] dark:text-[#F5F5F5]">Exception for Linked Sickness Periods:</strong> If you were off sick for 4 or more consecutive days within the previous 8 weeks and already served your 3 waiting days, the new period of sickness is classed as &ldquo;linked&rdquo;. For linked periods, no waiting days apply and SSP is payable from your first qualifying day off.
+            <strong className="text-[#111111] dark:text-[#F5F5F5]">Linked Sickness Periods:</strong> If you were off sick for 4 or more consecutive days within the previous 8 weeks, the new period of sickness is classed as &ldquo;linked&rdquo; and counts towards the same overall 28-week maximum SSP allowance.
           </div>
         </div>
 
