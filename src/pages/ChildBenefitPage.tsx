@@ -17,8 +17,8 @@ export const ChildBenefitPage: React.FC = () => {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
       <SEO
-        title="Child Benefit Calculator UK 2026/27"
-        description="Calculate Child Benefit for 2026/27 and the High Income Charge over £60,000 — see what you keep and whether to claim."
+        title="Child Benefit Calculator UK 2026/27 | HICBC High Income Charge"
+        description="Calculate UK Child Benefit and the High Income Child Benefit Charge (HICBC) for 2026/27 — see what you keep and whether to claim."
         keywords={[
           'child benefit calculator uk',
           'high income child benefit charge calculator',

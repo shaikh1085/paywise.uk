@@ -18,8 +18,8 @@ export const RedundancyPayPage: React.FC = () => {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
       <SEO
-        title="Redundancy Pay Calculator UK 2026/27"
-        description="Work out statutory redundancy pay by age, service and weekly pay, and see how much is tax-free under the £30,000 limit."
+        title="Redundancy Pay Calculator UK | Statutory Redundancy & Tax-Free Amount"
+        description="Calculate your UK statutory redundancy pay based on age, length of service, and weekly pay, and see how much is tax-free under the £30,000 exemption."
         keywords={[
           'redundancy pay calculator',
           'statutory redundancy pay calculator uk',
@@ -35,7 +35,7 @@ export const RedundancyPayPage: React.FC = () => {
         canonicalPath="/redundancy-pay-calculator"
         isCalculator={true}
         calculatorName="Redundancy Pay Calculator UK"
-        calculatorDescription="Work out statutory redundancy pay by age, service and weekly pay, and see how much is tax-free under the £30,000 limit."
+        calculatorDescription="Calculate your UK statutory redundancy pay based on age, length of service, and weekly pay, and see how much is tax-free under the £30,000 exemption."
         faqs={REDUNDANCY_FAQS}
         breadcrumbs={breadcrumbs}
       />
